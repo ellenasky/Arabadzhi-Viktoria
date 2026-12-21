@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO (🔴): замінити ВАШ-ДОМЕН на реальний домен
+Sitemap: https://ВАШ-ДОМЕН/sitemap.xml

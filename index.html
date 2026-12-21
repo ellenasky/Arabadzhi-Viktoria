@@ -1,0 +1,1874 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: file:; connect-src 'self' https://formspree.io; form-action 'self'; base-uri 'self'; object-src 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="description" content="Viktoria Arabadzhi — бізнес-супровід та навчання: від ідеї до автономної системи. Коучинг і консультації онлайн або очно в Лейпцигу, Німеччина." />
+<meta name="theme-color" content="#701F36" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Viktoria Arabadzhi — Business завдяки психології" />
+<meta property="og:description" content="Бізнес-супровід та навчання: від ідеї до автономної системи." />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<meta property="og:site_name" content="Viktoria Arabadzhi" />
+<meta property="og:locale" content="uk_UA" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Viktoria Arabadzhi — Business завдяки психології" />
+<meta name="twitter:description" content="Бізнес-супровід та навчання: від ідеї до автономної системи." />
+<!-- TODO (🔴 перед публікацією): вказати реальний домен і розкоментувати три рядки нижче.
+     og:image — картинка 1200×630 px, до 1 МБ, адреса повна з https://
+<link rel="canonical" href="https://ВАШ-ДОМЕН/" />
+<meta property="og:url" content="https://ВАШ-ДОМЕН/" />
+<meta property="og:image" content="https://ВАШ-ДОМЕН/assets/og-image.jpg" />
+-->
+<!-- TODO: аналітика. Якщо підключаєте — оновіть Content-Security-Policy (script-src / connect-src / img-src)
+     та додайте банер згоди на cookies (ЄС/GDPR) ДО запуску тегів. -->
+<!-- GA4: вставити тег тут -->
+<!-- Meta Pixel: вставити тут -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Viktoria Arabadzhi", "jobTitle": "Коуч", "description": "Viktoria Arabadzhi — бізнес-супровід та навчання: від ідеї до автономної системи. Коучинг і консультації онлайн або очно в Лейпцигу, Німеччина.", "address": {"@type": "PostalAddress", "addressLocality": "Leipzig", "addressCountry": "DE"}, "sameAs": ["https://www.instagram.com/viktoria_arabadzhi_/"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Запорізький національний університет"}, {"@type": "CollegeOrUniversity", "name": "Університет сучасних знань"}, {"@type": "CollegeOrUniversity", "name": "Донецький національний університет імені Василя Стуса"}]}</script>
+<!-- TODO: у JSON-LD додати "url": "https://ВАШ-ДОМЕН/" після вибору домену -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viktoria Arabadzhi — Business завдяки психології | Лейпциг</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <script>window.CASE_IU = "assets/img/case-iu.webp"; window.CASE_BOOK = "assets/img/case-book.webp"; window.PHOTO_TK = "assets/img/toolkit.webp"; window.PHOTO2 = "assets/img/about.webp"; window.PHOTO_WK = "assets/img/work.webp"; window.PHOTO_CT = "assets/img/contact.webp"; window.PHOTO_JR = "assets/img/journey.webp";</script>
+  <style>
+    :root { --red:#701F36; --blue:#B8D0E0; --ink:#302B30; --paper:#F5F0E9; --dark:#302B30; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--ink); overflow-x:hidden; }
+    .mono { font-family:'JetBrains Mono',monospace; }
+
+    /* ---------- scroll stages ---------- */
+    #wrapA { height:1520vh; position:relative; }
+    #wrapB { height:240vh; position:relative; }
+    .stage { position:sticky; top:0; height:100vh; height:100dvh; overflow:hidden; }
+    .layer { position:absolute; inset:0; }
+
+    /* ---------- nav (shared, fixed) ---------- */
+    .nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; align-items:center;
+           justify-content:space-between; padding:26px 5vw; pointer-events:none; }
+    .nav > * { pointer-events:auto; }
+    /* меню видно только на первом (hero) и последнем (contact) экране */
+    .nav { transition:opacity .45s ease, transform .5s cubic-bezier(.2,.7,.2,1), visibility 0s linear 0s; }
+    .nav:not([data-state="hero"]):not([data-state="contact"]) { opacity:0; transform:translateY(-100%); visibility:hidden; pointer-events:none; transition:opacity .35s ease, transform .4s ease, visibility 0s linear .4s; }
+    .nav:not([data-state="hero"]):not([data-state="contact"]) > * { pointer-events:none; }
+    .logo { font-family:'Anton',sans-serif; font-size:24px; letter-spacing:.02em; color:var(--ink);
+            background:none; border:0; transition:color .35s; }
+    .logo sup { color:var(--red); font-size:13px; margin-left:2px; transition:color .35s; }
+    .links { display:flex; align-items:center; gap:6px; font-size:12px; font-weight:500; }
+    .links a, .links button { padding:7px 14px; border-radius:999px; color:var(--ink); text-decoration:none;
+            background:none; border:0; font:inherit; opacity:.75; transition:all .35s; }
+    .links a:hover, .links button:hover { opacity:1; }
+    .links .active { background:var(--red); color:#fff; opacity:1; font-weight:600;
+            box-shadow:0 8px 20px -6px rgba(112,31,54,.6); }
+    .nav[data-state="awards"] .logo { color:var(--red); }
+    .nav[data-state="contact"] .logo, .nav[data-state="contact"] .logo sup { color:#fff; }
+    .nav[data-state="contact"] .links a, .nav[data-state="contact"] .links button { color:#fff; }
+    .nav[data-state="contact"] .links .active { background:#fff; color:var(--red); box-shadow:none; }
+
+    /* ================= 1 — HERO ================= */
+    .hero { background:radial-gradient(55% 75% at 72% 48%, #FBF8F3 0%, #F5F0E9 55%, #EAE3D9 100%); }
+    .hero::before { content:""; position:absolute; left:-4%; top:-10%; width:11vw; height:130%;
+            transform:skewX(-18deg); background:linear-gradient(180deg,rgba(184,208,224,.55),rgba(184,208,224,0));
+            filter:blur(2px); }
+    .fx { position:absolute; inset:0; will-change:transform,opacity; }
+    .par { position:absolute; will-change:transform; }
+
+    .par-giant { right:1.5vw; top:10vh; transform:translate(calc(var(--mx,0)*-16px), calc(var(--my,0)*-10px)); z-index:1; }
+    .giant { display:flex; font-family:'Anton',sans-serif; color:var(--red); font-size:18vw; line-height:.9; }
+    .giant .ch { display:inline-block; overflow:hidden; }
+    .giant .ch i { display:block; font-style:normal; transform:translateY(105%);
+            animation:rise 1.1s cubic-bezier(.2,.8,.2,1) forwards; animation-delay:calc(var(--i)*75ms + 250ms); }
+
+    .par-portrait { right:7vw; bottom:0; height:88vh; z-index:2;
+            transform:translate(calc(var(--mx,0)*12px + var(--sx,0vw)), calc(var(--my,0)*6px)); }
+    .portrait-wink { position:absolute; right:0; bottom:0; height:100%; width:auto; max-width:46vw; object-fit:contain; object-position:bottom; opacity:0; transition:opacity .14s ease; pointer-events:none; }
+    .portrait-wink.on { opacity:1; }
+    .portrait { height:100%; width:auto; max-width:46vw; display:block; opacity:0; transform:translateY(40px);
+            animation:fadeUp 1.2s cubic-bezier(.2,.8,.2,1) .7s forwards; }
+
+    /* Фото с фоном: скругление + затухание снизу. Для PNG без фона: <body class="cutout"> */
+    body.framed .portrait, body.framed .about-img img, body.framed .tp-img, body.framed .wk-photo img, body.framed .jr-photo img, body.framed .tk-photo img {
+            border-radius:28px 28px 0 0; object-fit:cover; object-position:top;
+            -webkit-mask-image:linear-gradient(to bottom,#000 85%,transparent 100%);
+                    mask-image:linear-gradient(to bottom,#000 85%,transparent 100%); }
+    body.framed .portrait { box-shadow:0 30px 60px -20px rgba(0,0,0,.35); }
+    body.cutout .portrait, body.cutout .about-img img, body.cutout .tp-img, body.cutout .wk-photo img, body.cutout .jr-photo img, body.cutout .tk-photo img {
+            object-fit:contain; object-position:bottom;
+            -webkit-mask-image:linear-gradient(to bottom,#000 92%,transparent 100%);
+                    mask-image:linear-gradient(to bottom,#000 92%,transparent 100%); }
+
+    .hero-left { position:absolute; left:5vw; top:34vh; z-index:3; max-width:min(560px,44vw); }
+    .hi { font-size:13px; color:#6C646A; margin-bottom:18px; opacity:0; animation:fadeUp .9s ease .5s forwards; }
+    .h1 { font-family:'Anton','Oswald','Roboto Condensed','Arial Narrow',sans-serif; font-weight:400; font-size:clamp(40px,min(6vw,10.5vh),112px); line-height:.95; letter-spacing:.005em; }
+    .h1 .ln { white-space:nowrap; display:block; overflow:hidden; padding-bottom:.04em; }
+    .h1 .ln span { display:block; transform:translateY(110%); animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards; }
+    .h1 .l1 span { animation-delay:.6s; color:var(--ink); }
+    .h1 .l2 span { animation-delay:.75s; color:var(--red); }
+    .lead { margin-top:22px; font-size:15px; line-height:1.55; color:#555; max-width:430px;
+            opacity:0; animation:fadeUp .9s ease 1.05s forwards; }
+    .btns { margin-top:26px; display:flex; gap:12px; opacity:0; animation:fadeUp .9s ease 1.2s forwards; }
+    .btn { padding:13px 24px; border-radius:999px; font-size:13px; font-weight:600; text-decoration:none;
+            transition:transform .3s, box-shadow .3s; border:1.5px solid var(--ink); color:var(--ink);
+            background:transparent; font-family:inherit; }
+    .btn.red { background:var(--red); border-color:var(--red); color:#fff; box-shadow:0 14px 28px -8px rgba(112,31,54,.65); }
+    .btn:hover { transform:translateY(-3px); }
+
+    .scroll-hint { position:absolute; left:50%; bottom:22px; transform:translateX(-50%); z-index:5;
+            font-size:10px; letter-spacing:.2em; color:#888; opacity:0; animation:fadeUp .8s ease 1.8s forwards; }
+
+    /* ================= 2 — ABOUT ================= */
+    .about { z-index:20; clip-path:polygon(0 0,-35% 0,-65% 100%,0 100%);
+            background:
+              radial-gradient(60% 70% at 15% 70%, rgba(184,208,224,.75) 0%, rgba(184,208,224,0) 70%),
+              radial-gradient(50% 60% at 40% 15%, rgba(112,31,54,.10) 0%, rgba(112,31,54,0) 70%),
+              linear-gradient(120deg,#CFDDE6 0%,#E6E6E4 38%,#F5F0E9 72%); }
+    .about-img { position:absolute; left:5vw; bottom:0; height:86vh; will-change:transform; }
+    .about-img img { height:100%; width:auto; max-width:44vw; display:block; object-fit:contain !important; object-position:bottom left !important; border-radius:0 !important; -webkit-mask-image:none !important; mask-image:none !important; box-shadow:none !important; }
+
+    .about-img .about-hands { position:absolute; left:0; bottom:0; opacity:0; transition:opacity .7s ease-in-out; pointer-events:none; }
+    .about-img .about-hands.on { opacity:1; }
+    .about-copy { position:absolute; left:44vw; right:6vw; top:21vh; }
+    .tag { font-size:11px; letter-spacing:.18em; color:#6C646A; margin-bottom:22px; text-transform:uppercase; }
+    .about-text { font-size:clamp(22px,2.75vw,46px); line-height:1.16; font-weight:600; letter-spacing:-.015em; max-width:900px; }
+    .w { display:inline-block; margin-right:.26em; opacity:.12; will-change:opacity,filter,transform; }
+    .w.hl { color:var(--red); }
+
+    .stats { position:absolute; right:6vw; bottom:9vh; display:flex; gap:16px; z-index:3; }
+    .stat { background:#fff; border-radius:20px; padding:18px 26px 16px; min-width:132px;
+            box-shadow:0 22px 44px -14px rgba(0,0,0,.2); opacity:0; transform:translateY(30px) scale(.95);
+            transition:opacity .6s ease, transform .7s cubic-bezier(.2,.9,.3,1.2); }
+    .stats.in .stat { opacity:1; transform:none; }
+    .stats.in .stat:nth-child(2) { transition-delay:.12s; }
+    .stats.in .stat:nth-child(3) { transition-delay:.24s; }
+    .stat .num { font-family:'Anton',sans-serif; font-size:clamp(34px,4vw,60px); line-height:1; }
+    .stat .num em { font-style:normal; color:var(--red); font-size:.55em; vertical-align:top; margin:0 2px; }
+    .stat .num .tl { font-family:'Oswald','Anton',sans-serif; font-weight:700; font-size:.82em; margin-left:.12em; white-space:nowrap; }
+    .stat .num .tl .tn { font-family:'Anton',sans-serif; font-weight:400; font-size:1.2195em; }
+    .stat .lab { margin-top:10px; font-size:9px; letter-spacing:.16em; color:#767676; text-transform:uppercase; }
+
+
+    /* ---- about: education (replaces text + stats after reveal) ---- */
+    .edu { position:absolute; left:44vw; right:6vw; top:15vh; z-index:4; pointer-events:none; }
+    .edu .tag { opacity:0; }
+    .edu-list { display:flex; flex-direction:column; gap:14px; max-width:880px; }
+    .edu-card { position:relative; background:#fff; color:var(--ink); border-radius:26px; padding:clamp(14px,2vh,22px) clamp(20px,2.2vw,32px) clamp(14px,2vh,22px);
+                box-shadow:0 26px 50px -18px rgba(48,43,48,.28), 0 0 0 1px rgba(48,43,48,.05); opacity:0; will-change:opacity,transform,filter; overflow:hidden; }
+    .edu-card.dark { background:var(--red); color:#fff; box-shadow:0 26px 50px -18px rgba(112,31,54,.55); }
+    .edu-card.dark::after { content:""; position:absolute; right:-70px; top:-90px; width:200px; height:200px; border-radius:50%; background:rgba(255,255,255,.07); pointer-events:none; }
+    .edu-top { display:flex; justify-content:space-between; align-items:center; gap:12px; font-family:'JetBrains Mono',monospace; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:#6C646A; }
+    .edu-card.dark .edu-top { color:rgba(255,255,255,.72); }
+    .edu-uni { display:flex; align-items:center; gap:16px; margin-top:clamp(10px,1.5vh,16px); padding-bottom:clamp(10px,1.5vh,16px); border-bottom:1px solid rgba(48,43,48,.12); }
+    .edu-card.dark .edu-uni { border-bottom-color:rgba(255,255,255,.2); }
+    .edu-ico { flex:none; width:clamp(46px,3.9vw,58px); aspect-ratio:1; border-radius:16px; display:grid; place-items:center; background:#F5F0E9; border:1px solid rgba(48,43,48,.09); color:var(--ink); }
+    .edu-card.dark .edu-ico { background:rgba(255,255,255,.13); border-color:rgba(255,255,255,.22); color:#fff; }
+    .edu-ico svg { width:46%; height:46%; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+    .edu-uni small { display:block; font-size:10.5px; letter-spacing:.14em; font-weight:700; text-transform:uppercase; color:var(--red); }
+    .edu-card.dark .edu-uni small { color:rgba(255,255,255,.78); }
+    .edu-uni b { display:block; margin-top:5px; font-size:clamp(14px,1.3vw,19px); line-height:1.22; font-weight:600; letter-spacing:-.005em; }
+    .edu-title { margin-top:clamp(10px,1.5vh,16px); font-family:'Oswald','Anton',sans-serif; font-weight:600; font-size:clamp(22px,2.35vw,36px); line-height:1.08; letter-spacing:.005em; text-transform:uppercase; }
+    .edu-pills { display:flex; flex-wrap:wrap; gap:8px; margin-top:clamp(10px,1.5vh,16px); }
+    .edu-pills span { padding:7px 15px; border-radius:99px; font-size:12px; font-weight:500; border:1px solid rgba(112,31,54,.4); color:var(--red); }
+    .edu-pills span + span { border-color:rgba(48,43,48,.16); color:#6c646a; }
+    .edu-card.dark .edu-pills span { border-color:rgba(255,255,255,.55); color:#fff; }
+    .edu-card.dark .edu-pills span + span { border-color:rgba(255,255,255,.28); color:rgba(255,255,255,.85); }
+
+    @media (max-height:920px) { .edu-pills { position:absolute; top:10px; right:clamp(20px,2.2vw,32px); margin:0; gap:6px; } .edu-pills span { padding:4px 11px; font-size:11px; } .edu-title { margin-top:12px; } }
+    @media (max-height:760px) and (min-width:781px) { .edu { top:12vh; } .edu-list { gap:10px; } .edu-card { padding:11px 24px 12px; border-radius:22px; } .edu-uni { margin-top:8px; padding-bottom:8px; } .edu-ico { width:42px; border-radius:13px; } .edu-title { font-size:24px; margin-top:8px; } }
+    .edge { position:absolute; inset:0; width:100%; height:100%; z-index:40; pointer-events:none; opacity:0; }
+    .edge line { stroke:var(--red); stroke-width:2; vector-effect:non-scaling-stroke;
+            filter:drop-shadow(0 0 6px rgba(112,31,54,.8)); }
+
+    /* ================= 3 — WORK (selected work) ================= */
+    .work { z-index:30; clip-path:polygon(0 0,-35% 0,-65% 100%,0 100%);
+            background:radial-gradient(60% 80% at 72% 55%, #FBF8F3 0%, #F5F0E9 58%, #EAE3D9 100%); }
+    .work::before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.55;
+            background-image:linear-gradient(rgba(0,0,0,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.04) 1px,transparent 1px);
+            background-size:64px 64px;
+            -webkit-mask-image:radial-gradient(75% 75% at 55% 55%,#000,transparent);
+                    mask-image:radial-gradient(75% 75% at 55% 55%,#000,transparent); }
+
+    .wk-head { position:absolute; left:3vw; top:11vh; z-index:5; display:flex; align-items:center; gap:26px; }
+    .wk-head .tag { margin:0; }
+    #about-tag, #wk-tag { display:none; }
+    .cn-stack { position:relative; width:60px; height:58px; }
+    .cn-stack span { position:absolute; left:0; top:0; font-family:'Anton',sans-serif; font-size:58px; line-height:1; will-change:opacity,transform; }
+    .cn-total { font-family:'JetBrains Mono',monospace; font-size:14px; color:#888; margin-left:-14px; align-self:flex-end; padding-bottom:6px; }
+    .cn-line { width:150px; height:2px; background:rgba(112,31,54,.18); position:relative; }
+    .cn-line i { position:absolute; left:0; top:0; bottom:0; background:var(--red); width:12%; box-shadow:0 0 8px rgba(112,31,54,.6); }
+
+    .wk-arrows { position:absolute; right:3vw; top:11vh; z-index:6; display:flex; gap:10px; }
+    .wk-arrows button { width:40px; height:40px; border-radius:50%; border:0; background:transparent; color:#444; font-size:26px; line-height:1; cursor:pointer; transition:background .25s, color .25s; }
+    .wk-arrows button:hover { background:rgba(112,31,54,.1); color:var(--red); }
+    .wk-photo { position:absolute; right:5vw; bottom:0; height:88vh; z-index:2; will-change:transform; }
+    .wk-photo img { height:100% !important; width:auto !important; max-width:40vw !important; display:block; object-fit:contain !important; object-position:bottom right !important;
+            border-radius:0 !important; -webkit-mask-image:none !important; mask-image:none !important; filter:drop-shadow(0 24px 40px rgba(60,30,40,.22)); }
+
+    .wk-item { position:absolute; inset:0; z-index:4; pointer-events:none; }
+    .wk-card, .wk-mock { will-change:transform,opacity,filter; }
+    .wk-card { position:absolute; left:3vw; top:28vh; width:34vw; padding:28px 34px 32px; border-radius:24px;
+            background:rgba(255,255,255,.94); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+            border:1px solid rgba(255,255,255,.95); box-shadow:0 30px 60px -24px rgba(0,0,0,.28); }
+    .wk-top { display:flex; justify-content:space-between; font-size:10px; letter-spacing:.16em; color:#9a9a9a; margin-bottom:22px; text-transform:uppercase; }
+    .wk-title { font-family:'Anton',sans-serif; font-weight:400; font-size:clamp(38px,4.5vw,72px); line-height:1;
+            text-transform:uppercase; letter-spacing:.01em; }
+    .wk-desc { margin-top:16px; font-size:15px; line-height:1.5; color:#666; max-width:none; }
+    .wk-stack { margin-top:18px; display:flex; flex-wrap:wrap; gap:8px; font-size:12px; color:var(--red); font-weight:500; }
+    .wk-stack span { border:1px solid var(--red); border-radius:999px; padding:4px 12px; }
+    .wk-link { display:inline-block; margin-top:24px; font-size:14px; font-weight:600; color:#fff; background:var(--red); text-decoration:none; padding:13px 24px; border-radius:999px; box-shadow:0 14px 26px -10px rgba(112,31,54,.6); transition:transform .25s; }
+    .wk-link:hover { transform:translateY(-2px); }
+
+    .wk-mock { position:absolute; left:39vw; top:14vh; width:23vw; min-width:250px; }
+    .mk { background:var(--red); border-radius:24px; padding:22px; color:#fff; min-height:66vh; display:flex; flex-direction:column; justify-content:space-between;
+          box-shadow:0 30px 60px -18px rgba(112,31,54,.55), inset 0 0 0 1px rgba(255,255,255,.18);
+          animation:bob 6s ease-in-out infinite; }
+    @keyframes bob { 50% { transform:translateY(-8px); } }
+
+    .g-svg { width:88%; display:block; margin:4px auto 0; }
+    .g-num { font-family:'Anton',sans-serif; font-size:clamp(40px,3.8vw,60px); text-align:center; margin-top:-3.1vw; line-height:1; }
+    .g-lab { text-align:center; font-size:11px; letter-spacing:.14em; opacity:.9; margin-top:6px; }
+    .rows { list-style:none; margin-top:22px; display:flex; flex-direction:column; gap:12px; }
+    .rows li b { display:none; }
+    .rows li { background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.3); color:#fff; border-radius:16px; padding:15px 16px; font-size:clamp(12px,1.05vw,15px); font-weight:500;
+          display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .rows li span { display:flex; align-items:center; gap:6px; }
+    .rows li span::before { content:""; width:6px; height:6px; border-radius:50%; background:var(--red); flex:none; }
+    .rows li b { font-weight:700; font-size:8px; letter-spacing:.08em; color:var(--red); }
+
+    .wk-mock.photo { width:23vw; min-width:0; }
+    .mk.mk-photo { padding:8px; line-height:0; justify-content:center; min-height:0; }
+    .wk-mock.photo.short { top:25vh; }
+    .mk-photo img { display:block; width:100%; height:auto; border-radius:16px; }
+    .hm { display:grid; grid-template-columns:repeat(10,1fr); gap:4px; }
+    .hm i { aspect-ratio:1; border-radius:3px; background:#fff; display:block; }
+    .hm-bar { margin-top:14px; display:flex; align-items:center; gap:8px; font-size:7px; letter-spacing:.16em; }
+    .hm-bar .t { flex:1; height:4px; border-radius:4px; background:rgba(255,255,255,.35); position:relative; }
+    .hm-bar .t b { position:absolute; left:62%; top:-3px; width:10px; height:10px; border-radius:50%; background:#fff; }
+
+    .sc-bubble { background:#fff; color:#302B30; border-radius:12px; padding:10px 12px; font-size:9px; line-height:1.45; }
+    .sc-tiles { display:grid; grid-template-columns:1.1fr 1fr; gap:8px; margin-top:12px; }
+    .sc-tiles i { display:block; border-radius:14px; }
+    .sc-tiles .t1 { background:#fff; grid-row:span 2; height:118px; }
+    .sc-tiles .t2 { background:#302B30; height:56px; }
+    .sc-tiles .t3 { background:#B8D0E0; height:54px; }
+    .sc-chip { margin-top:12px; background:#302B30; border-radius:9px; padding:9px 11px; font-size:8px; line-height:1.5; letter-spacing:.02em; }
+    .sc-chip em { font-style:normal; color:var(--blue); }
+
+    /* ================= 4 — JOURNEY ================= */
+    .journey { z-index:35; clip-path:polygon(0 0,-35% 0,-65% 100%,0 100%);
+            background:radial-gradient(62% 90% at 30% 62%, #FBF8F3 0%, #F5F0E9 58%, #EAE3D9 100%); }
+    .jr-year { position:absolute; left:3vw; top:22vh; z-index:1; display:flex; font-family:'Anton',sans-serif;
+            font-size:46vh; line-height:1.1; color:transparent; -webkit-text-stroke:2px var(--red); will-change:transform,opacity; }
+    .yd { display:block; height:1.1em; overflow:hidden; }
+    .yd > div { will-change:transform; }
+    .yd > div > span { display:block; height:1.1em; line-height:1.1em; }
+
+    .jr-photo { position:absolute; left:4vw; bottom:0; height:86vh; z-index:3; will-change:transform; }
+    .jr-photo img { height:100%; width:auto; max-width:40vw; display:block; object-fit:contain !important; object-position:bottom left !important; border-radius:0 !important; -webkit-mask-image:none !important; mask-image:none !important; box-shadow:none !important; }
+
+    .jr-copy { position:absolute; left:57vw; right:5vw; top:15vh; z-index:4; }
+    .jr-tag { margin-bottom:18px; }
+    .jr-h { font-family:'Anton',sans-serif; font-weight:400; font-size:clamp(40px,5vw,84px); line-height:.95;
+            text-transform:uppercase; letter-spacing:.005em; }
+    .jr-h .ln { display:block; overflow:hidden; padding-bottom:.05em; }
+    .jr-h .ln > span { display:block; will-change:transform; }
+    .jr-h .r { color:var(--red); }
+    .jr-h .ln > span.cyr { line-height:1.08; }
+
+    .jr-tl { position:absolute; left:57vw; top:46vh; width:36vw; height:45vh; z-index:4; }
+    .jr-line { position:absolute; left:3px; top:8px; width:2px; height:30vh; display:block;
+            background:linear-gradient(var(--red),rgba(112,31,54,.35)); transform-origin:bottom; transform:scaleY(0); }
+    .jr-ent { position:absolute; left:0; width:100%; padding-left:30px; opacity:0; will-change:opacity,transform,filter; }
+    .jr-ent::before { content:""; position:absolute; left:0; top:3px; width:8px; height:8px; border-radius:50%;
+            background:var(--red); box-shadow:0 0 0 4px rgba(112,31,54,.15); }
+    .jr-when { font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.16em; color:var(--red); text-transform:uppercase; }
+    .jr-title { font-family:'Anton',sans-serif; font-size:clamp(20px,2vw,32px); text-transform:uppercase; line-height:1.05; margin-top:6px; }
+    .jr-sub { font-size:13px; color:#777; margin-top:5px; }
+
+    /* ================= 4b — TOOLKIT (everything in orbit) ================= */
+    .toolkit { z-index:36; clip-path:polygon(0 0,-35% 0,-65% 100%,0 100%);
+            background:radial-gradient(55% 80% at 50% 58%, #FBF8F3 0%, #F5F0E9 56%, #EAE3D9 100%); }
+    .tk-copy { position:absolute; left:5vw; top:17vh; z-index:6; }
+    .tk-tag { margin-bottom:16px; }
+    .tk-h { font-family:'Anton',sans-serif; font-weight:400; font-size:clamp(40px,5.5vw,96px); line-height:.92;
+            text-transform:uppercase; letter-spacing:.005em; }
+    .tk-h .ln { display:block; overflow:hidden; padding-bottom:.05em; }
+    .tk-h .ln > span { display:block; will-change:transform; }
+    .tk-h .r { color:var(--red); }
+
+    .tk-photo { position:absolute; left:50%; bottom:0; height:86vh; z-index:3; will-change:transform; }
+    .tk-photo img { height:100%; width:auto; max-width:36vw; display:block; object-fit:contain !important; object-position:bottom !important; border-radius:0 !important; -webkit-mask-image:none !important; mask-image:none !important; box-shadow:none !important; }
+
+    .tk-orbit { position:absolute; inset:0; pointer-events:none; }
+    .chip { position:absolute; left:0; top:0; padding:7px 14px; border-radius:999px; background:var(--red); color:#fff;
+            font-size:11px; font-weight:600; letter-spacing:.02em; white-space:nowrap; opacity:0;
+            box-shadow:0 10px 22px -6px rgba(112,31,54,.55), inset 0 0 0 1px rgba(255,255,255,.2); will-change:transform,opacity,filter; }
+
+    .tk-band { position:absolute; left:-6vw; right:-6vw; bottom:7vh; height:66px; z-index:5; background:var(--red);
+            transform:rotate(-3.2deg); overflow:hidden; display:flex; align-items:center;
+            box-shadow:0 22px 44px -16px rgba(112,31,54,.6); }
+    .tk-track { display:flex; white-space:nowrap; will-change:transform; font-family:'Anton',sans-serif;
+            font-size:30px; letter-spacing:.03em; color:#fff; text-transform:uppercase; }
+    .tk-track span { padding:0 .55em; }
+    .tk-track span::after { content:"+"; margin-left:1.1em; font-size:.9em; opacity:.9; }
+
+    /* ================= 5 — AWARDS (proof of work) ================= */
+    .awards { background:#EBE4DA; padding:96px 5vw 0; display:flex; flex-direction:column; justify-content:space-between; }
+    .aw-tag { font-size:11px; letter-spacing:.18em; color:#6C646A; text-transform:uppercase; margin-bottom:20px; }
+    .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; max-width:800px; }
+    .pcard { border-radius:16px; padding:20px; color:#fff; }
+    .pcard.r { background:var(--red); box-shadow:0 14px 28px -6px rgba(112,31,54,.45); }
+    .pcard.d { background:var(--dark); box-shadow:0 14px 28px -6px rgba(48,43,48,.35); }
+    .pcard .big { font-family:'Anton',sans-serif; font-size:clamp(36px,3.4vw,48px); line-height:1; letter-spacing:.01em; }
+    .pcard .big sup { font-size:24px; vertical-align:top; line-height:1.1; margin-left:2px; }
+    .pcard.d .big sup { color:var(--blue); }
+    .pcard .pl { font-size:10px; letter-spacing:.1em; text-transform:uppercase; margin-top:12px; opacity:.9; }
+    .aw-mid { max-width:768px; margin:auto 0; width:100%; }
+    .aw-hint { padding-bottom:24px; font-size:12px; color:#A39BA0; }
+
+    .carousel-scene { perspective:1100px; width:100%; height:240px; display:flex; align-items:center; justify-content:center; }
+    .carousel-ring { position:relative; width:210px; height:135px; transform-style:preserve-3d; transform:rotateX(-8deg); }
+    .cert-card { position:absolute; inset:0; border-radius:14px; padding:16px; display:flex; flex-direction:column;
+            justify-content:space-between; box-shadow:0 15px 35px rgba(0,0,0,.12); border:1px solid rgba(0,0,0,.06);
+            backface-visibility:visible; user-select:none; }
+    .cert-card.w1 { background:#fff; color:#302B30; }
+    .cert-card.r1 { background:var(--red); color:#fff; }
+    .c-top { display:flex; justify-content:space-between; align-items:flex-start; }
+    .c-num { font-family:'JetBrains Mono',monospace; font-size:9px; opacity:.6; }
+    .c-check { width:16px; height:16px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:9px; }
+    .w1 .c-check { background:var(--red); color:#fff; }
+    .r1 .c-check { background:#fff; color:var(--red); }
+    .c-title { font-weight:600; font-size:12px; line-height:1.3; }
+    .c-org { font-size:10px; opacity:.6; margin-top:4px; }
+
+    /* ================= 4 — CONTACT (red) ================= */
+    .contact { z-index:20; background:var(--red); color:#fff; padding:96px 5vw 32px;
+            display:flex; flex-direction:column; justify-content:space-between;
+            clip-path:polygon(0 0,0% 0,0% 100%,0 100%); will-change:clip-path; }
+    .contact-fg { z-index:40; background:transparent; pointer-events:none; }
+    .contact-fg a, .contact-fg button { pointer-events:auto; }
+    .ct-tag { font-size:11px; letter-spacing:.18em; color:rgba(255,255,255,.8); text-transform:uppercase; }
+    .ct-cta { display:none; }
+    .ct-giant { position:absolute; inset:0; padding-right:calc(min(31vw,440px) + 8vw); display:flex; align-items:center; justify-content:center;
+            pointer-events:none; user-select:none; z-index:0; }
+    .ct-giant h2 { font-family:'Anton',sans-serif; font-weight:400; font-size:10vw; line-height:.9;
+            letter-spacing:-.01em; text-transform:uppercase; text-align:center; color:#fff; }
+    .ct-bottom { position:relative; z-index:30; display:flex; flex-direction:row; align-items:flex-end;
+            justify-content:space-between; gap:24px; }
+    .email { background:none; border:0; color:inherit; text-align:left; display:block; font:inherit; }
+    .email .e1, .email .e2 { font-family:'Anton',sans-serif; font-size:clamp(30px,5.2vw,64px); line-height:1; letter-spacing:.01em; }
+    .email .e1 { color:#fff; transition:transform .3s; }
+    .email:hover .e1 { transform:translateX(4px); }
+    .email .e2 { color:transparent; -webkit-text-stroke:1.5px rgba(255,255,255,.85); }
+    #copy-hint { font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.75); margin-top:16px; }
+    .ct-giant h2.cyr { line-height:.98; }
+    .ct-links { display:flex; flex-direction:column; gap:12px; min-width:270px; gap:12px; font-size:14px; font-weight:500; }
+    .ct-links a { display:flex; justify-content:space-between; align-items:center; color:#fff; text-decoration:none;
+            border-bottom:1px solid rgba(255,255,255,.25); padding-bottom:8px; transition:border-color .3s; }
+    .ct-links a:hover { border-color:#fff; }
+    .ct-links .top { background:none; border:0; color:rgba(255,255,255,.8); text-align:right; margin-top:8px;
+            font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.16em; text-transform:uppercase; }
+    .ct-links .top:hover { color:#fff; }
+
+
+    /* ---------- contact form ---------- */
+    .contact-fg form, .contact-fg input, .contact-fg textarea, .contact-fg label { pointer-events:auto; }
+    .ct-form { position:absolute; right:4vw; top:11vh; width:min(31vw,440px); z-index:45; padding:24px 26px 22px; border-radius:26px;
+            background:var(--red);
+            border:1px solid rgba(255,255,255,.18); box-shadow:0 30px 60px -24px rgba(0,0,0,.45); color:#fff; }
+    .cf-title { font-size:clamp(22px,2vw,30px); line-height:1.1; display:block; }
+    .cf-sub { font-size:13px; line-height:1.45; color:rgba(255,255,255,.8); margin:8px 0 16px; }
+    .cf-in { display:block; width:100%; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.3); border-radius:14px;
+            padding:13px 16px; color:#fff; font:500 14px 'Inter',sans-serif; outline:none; transition:background .25s, border-color .25s; }
+    .cf-in::placeholder { color:rgba(255,255,255,.62); }
+    .cf-in:focus { background:rgba(255,255,255,.2); border-color:#fff; }
+    .cf-in.err { border-color:#ffd3d3; background:rgba(255,120,120,.22); animation:cfshake .35s; }
+    @keyframes cfshake { 25% { transform:translateX(-5px); } 75% { transform:translateX(5px); } }
+    textarea.cf-in { resize:none; height:84px; line-height:1.4; }
+    .cf-row { display:flex; flex-direction:column; gap:10px; }
+    .cf-lab { margin:14px 0 8px; font-size:9px; letter-spacing:.18em; color:rgba(255,255,255,.75); text-transform:uppercase; }
+    .cf-chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+    .cf-chip input { position:absolute; opacity:0; pointer-events:none; }
+    .cf-chip span { display:inline-block; padding:7px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.4); font-size:12px; font-weight:500; transition:background .2s, color .2s; user-select:none; }
+    .cf-chip:hover span { background:rgba(255,255,255,.16); }
+    .cf-chip input:checked + span { background:#fff; color:var(--red); border-color:#fff; }
+    .cf-btn { margin-top:14px; width:100%; border:0; border-radius:999px; background:#fff; color:var(--red); padding:15px 24px; font:700 14px 'Inter',sans-serif;
+            box-shadow:0 16px 28px -12px rgba(0,0,0,.4); transition:transform .25s; }
+    .cf-btn:hover { transform:translateY(-2px); }
+    .cf-note { margin-top:10px; font-size:10px; color:rgba(255,255,255,.65); text-align:center; }
+    .cf-done { display:none; text-align:center; padding:34px 6px 26px; }
+    .cf-done .ok { width:54px; height:54px; margin:0 auto 16px; border-radius:50%; background:#fff; color:var(--red); font-size:26px; line-height:54px; }
+    .cf-done p { font-size:14px; line-height:1.5; color:rgba(255,255,255,.88); margin-top:10px; }
+    .ct-form.sent .cf-body { display:none; }
+    .ct-form.sent .cf-done { display:block; }
+
+    /* floating portrait that glides to the centre over the wipe */
+    .tportrait { position:absolute; bottom:0; right:6%; width:min(58.6vh,46vw); height:88vh; z-index:30;
+            pointer-events:none; display:flex; justify-content:center; align-items:flex-end; will-change:transform,right; }
+    .tp-img { height:100%; width:100%; display:block; }
+    .tportrait .tp-img { object-fit:contain !important; object-position:bottom !important; border-radius:0 !important; -webkit-mask-image:none !important; mask-image:none !important; box-shadow:none !important; }
+    body.framed .tp-img { box-shadow:0 25px 50px -12px rgba(0,0,0,.25); }
+
+    /* ---------- cursor ---------- */
+    .cur-dot, .cur-ring { position:fixed; top:0; left:0; z-index:999; pointer-events:none; border-radius:50%; display:none; }
+    .cur-dot { width:7px; height:7px; background:var(--red); margin:-3.5px 0 0 -3.5px; transition:background .3s; }
+    .cur-ring { width:30px; height:30px; border:1.2px solid var(--red); margin:-15px 0 0 -15px; opacity:.6; transition:border-color .3s; }
+    body.on-red .cur-dot { background:#fff; }
+    body.on-red .cur-ring { border-color:#fff; }
+    @media (hover:hover) and (pointer:fine) {
+      body, body * { cursor:none !important; }
+      .cur-dot, .cur-ring { display:block; }
+    }
+
+    @keyframes rise   { to { transform:translateY(0); } }
+    @keyframes fadeUp { to { opacity:1; transform:none; } }
+
+
+    /* ---------- consultations ---------- */
+    .cs { position:sticky; z-index:1; background:var(--paper); padding:130px 5vw 60px; }
+    .cs-head { margin-bottom:22px; }
+    .cs-h { display:flex; flex-wrap:wrap; column-gap:.28em; font-size:clamp(36px,4.9vw,86px); line-height:1.02; color:var(--ink); }
+    .cs-h .r { color:var(--red); }
+    .cs-lead { max-width:760px; font-size:clamp(15px,1.25vw,19px); line-height:1.5; color:#5d555a; margin-bottom:44px; }
+    .cs-grid { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:22px; align-items:stretch; }
+    .cs-topics { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-content:start; }
+    .cs-sub { grid-column:1/-1; font-size:11px; letter-spacing:.18em; color:#6C646A; text-transform:uppercase; }
+    .cs-topic { background:#fff; border-radius:24px; padding:26px 24px 26px; box-shadow:0 16px 34px -14px rgba(48,43,48,.28); }
+    .cs-ico { width:52px; aspect-ratio:1; border-radius:15px; display:grid; place-items:center; background:var(--paper); border:1px solid rgba(48,43,48,.09); color:var(--red); }
+    .cs-ico svg { width:46%; height:46%; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+    .cs-topic h3 { margin-top:20px; font-size:clamp(17px,1.4vw,21px); line-height:1.2; font-weight:700; letter-spacing:-.01em; }
+    .cs-topic p { margin-top:10px; font-size:14px; line-height:1.5; color:#6c646a; }
+    .cs-card { position:relative; overflow:hidden; display:flex; flex-direction:column; background:var(--red); color:#fff; border-radius:26px; padding:32px 30px 28px; box-shadow:0 26px 46px -14px rgba(112,31,54,.6); --dot:#fff; }
+    .cs-card::after { content:""; position:absolute; right:-80px; top:-100px; width:240px; height:240px; border-radius:50%; background:rgba(255,255,255,.07); pointer-events:none; }
+    .cs-lab { display:block; font-size:10.5px; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.72); margin-bottom:14px; }
+    .cs-card .pk-list li { font-size:15px; }
+    .cs-fmt { margin-top:26px; padding-top:24px; padding-bottom:24px; border-top:1px solid rgba(255,255,255,.22); }
+    .cs-opts { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .cs-opt { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); border-radius:18px; padding:16px 18px 16px; }
+    .cs-opt b { display:block; font-family:'Oswald','Anton',sans-serif; font-weight:700; font-size:clamp(24px,2vw,30px); line-height:1; text-transform:uppercase; }
+    .cs-opt span { display:block; margin-top:7px; font-size:12.5px; opacity:.78; }
+    .cs-opt em { display:block; margin-top:14px; font-style:normal; font-family:'Oswald','Anton',sans-serif; font-weight:700; font-size:clamp(30px,2.7vw,42px); line-height:1; }
+    .cs-note { margin-top:16px; font-size:12px; line-height:1.5; opacity:.75; }
+    .cs-btn { margin-top:auto; width:100%; border:0; border-radius:999px; padding:16px 22px; font:700 14px 'Inter',sans-serif; background:#fff; color:var(--red); transition:transform .25s; cursor:pointer; }
+    .cs-card .cs-note + .cs-btn { margin-top:22px; }
+    .cs-btn:hover { transform:translateY(-3px); }
+    @media (max-width:980px) { .cs-grid { grid-template-columns:1fr; } .cs { padding:100px 5vw 50px; } }
+    @media (max-width:560px) { .cs-topics { grid-template-columns:1fr; } .cs-opts { grid-template-columns:1fr 1fr; gap:8px; } .cs-card { padding:22px 18px 20px; } .cs-opt { padding:12px 12px; border-radius:14px; } .cs-opt b { font-size:22px; } .cs-opt span { font-size:11px; margin-top:5px; line-height:1.25; } .cs-opt em { font-size:28px; margin-top:8px; } .cs-fmt { margin-top:16px; padding-top:16px; padding-bottom:14px; } .cs-lab { margin-bottom:10px; } .cs-card .pk-list li { font-size:14px; } .cs-note { margin-top:12px; font-size:11.5px; } .cs-card .cs-note + .cs-btn { margin-top:14px; } .cs-btn { padding:14px 20px; } }
+
+    /* ---------- packages ---------- */
+    .cp { position:relative; z-index:3; }
+    .pkw { position:relative; z-index:2; margin-top:-100vh; margin-top:-100dvh; }
+    .pk { position:sticky; top:0; z-index:2; background:var(--paper); padding:130px 5vw 100px; min-height:100vh; min-height:100dvh; }
+    #cp-edge { position:fixed; inset:0; width:100%; height:100%; z-index:40; pointer-events:none; opacity:0; }
+    #cp-edge line { stroke:var(--red); stroke-width:2; }
+    .pk-head { margin-bottom:44px; }
+    .pk-h { display:flex; flex-wrap:wrap; column-gap:.28em; font-size:clamp(40px,5.5vw,96px); line-height:1.02; color:var(--ink); }
+    .pk-h .r { color:var(--red); }
+    .pk-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; align-items:stretch; }
+    .pk-card { display:flex; flex-direction:column; background:#fff; color:var(--ink); border-radius:24px; padding:28px 26px 26px;
+               box-shadow:0 16px 34px -14px rgba(48,43,48,.28); position:relative; overflow:hidden; --dot:var(--red); }
+    .pk-card.r { background:var(--red); color:#fff; box-shadow:0 26px 46px -14px rgba(112,31,54,.6); --dot:#fff; }
+    .pk-card.d { background:var(--dark); color:#fff; box-shadow:0 22px 40px -14px rgba(48,43,48,.5); --dot:var(--blue); }
+    .rv { opacity:0; transform:translateY(46px); }
+    .rv.in { opacity:1; transform:none; transition:opacity .8s ease var(--d,0s), transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0s); }
+    .pk-card.rv.in:hover { transform:translateY(-8px); transition-delay:0s; transition-duration:.35s; }
+    .pk-top { display:flex; justify-content:space-between; font-size:11px; letter-spacing:.16em; opacity:.6; }
+    .pk-arr { font-size:16px; }
+    .pk-title { font-size:clamp(26px,2.3vw,38px); line-height:1.08; margin-top:22px; }
+    .pk-sub { font-size:14px; line-height:1.4; margin-top:8px; opacity:.8; }
+    .pk-meta { border-top:1px solid currentColor; border-top-color:rgba(127,127,127,.3); margin-top:18px; padding-top:14px; }
+    .pk-meta.grow { flex:1; }
+    .pk-lab { display:block; font-size:10px; letter-spacing:.16em; color:var(--red); margin-bottom:8px; }
+    .pk-card.r .pk-lab { color:rgba(255,255,255,.7); } .pk-card.d .pk-lab { color:var(--blue); }
+    .pk-meta p { font-size:14px; line-height:1.45; font-weight:500; }
+    .pk-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .pk-list li { position:relative; padding-left:16px; font-size:14px; line-height:1.4; font-weight:500; }
+    .pk-list li::before { content:""; position:absolute; left:0; top:.5em; width:6px; height:6px; border-radius:50%; background:var(--dot); }
+    .pk-foot { margin-top:22px; padding-top:18px; border-top:1px solid rgba(127,127,127,.3); }
+    .pk-price { font-family:'Oswald','Anton',sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(34px,3vw,46px); line-height:1; }
+    .pk-price.sm { font-family:'Oswald','Anton',sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(18px,1.5vw,22px); line-height:1.2; letter-spacing:.01em; }
+    .pk-note { font-size:12px; opacity:.7; margin-top:6px; }
+    .pk-btn { margin-top:18px; width:100%; border:0; border-radius:999px; padding:14px 22px; font:700 13px 'Inter',sans-serif; background:var(--red); color:#fff;
+              box-shadow:0 14px 26px -10px rgba(112,31,54,.6); transition:transform .25s; cursor:pointer; }
+    .pk-card.r .pk-btn { background:#fff; color:var(--red); box-shadow:none; }
+    .pk-card.d .pk-btn { background:var(--blue); color:var(--ink); box-shadow:none; }
+    .pk-btn:hover { transform:translateY(-3px); }
+    a.pk-btn { display:block; box-sizing:border-box; text-align:center; text-decoration:none; }
+    @media (max-width:980px) { .pk { padding:100px 5vw 70px; } }
+    @media (max-width:980px) { .pk-grid { display:flex; grid-template-columns:none; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; -webkit-overflow-scrolling:touch; margin:0 -5vw; padding:6px 5vw 18px; scrollbar-width:none; overscroll-behavior-x:contain; } .pk-grid::-webkit-scrollbar { display:none; } .pk-grid > .pk-card { flex:0 0 82%; max-width:380px; scroll-snap-align:center; box-sizing:border-box; } .pk-grid > .pk-card.rv.in:hover { transform:none; } }
+
+    /* ---------- language switcher ---------- */
+    .lang { display:flex; gap:2px; margin-left:14px; font-size:11px; font-weight:600; letter-spacing:.06em; }
+    .lang button { padding:6px 9px; border-radius:999px; border:1px solid transparent; background:none; color:var(--ink); font:inherit; opacity:.6; transition:all .3s; cursor:pointer; }
+    .lang button:hover { opacity:1; }
+    .lang button.on { opacity:1; border-color:var(--red); color:var(--red); }
+    .nav[data-state="contact"] .lang button { color:#fff; }
+    .nav[data-state="contact"] .lang button.on { border-color:#fff; color:#fff; }
+    @media (max-width:820px) {
+      .nav { flex-wrap:wrap; row-gap:4px; justify-content:space-between; }
+      .logo { font-size:19px; white-space:nowrap; }
+      .lang { order:2; margin-left:0; } .lang button { padding:5px 8px; font-size:10px; }
+      .links { order:3; flex:0 0 100%; overflow-x:auto; white-space:nowrap; gap:2px; scrollbar-width:none; }
+      .links::-webkit-scrollbar { display:none; }
+      .links a, .links button { padding:6px 11px; flex:0 0 auto; }
+    }
+
+    /* ---------- mobile ---------- */
+    @media (max-width:820px) {
+      .links a { display:none; }
+      .giant { font-size:26vw; }
+      .par-giant { top:12vh; right:2vw; }
+      .par-portrait { right:-6vw; height:58vh; }
+      .portrait { max-width:80vw; }
+      .hero-left { top:30vh; max-width:70vw; }
+      .h1 { font-size:15vw; }
+      .lead { font-size:13px; max-width:60vw; }
+      .about-img { left:-10vw; height:46vh; }
+      .about-copy { left:6vw; top:14vh; }
+      .about-text { font-size:22px; }
+      .stats { left:6vw; right:6vw; bottom:5vh; gap:10px; }
+      .edu { left:6vw; right:6vw; top:11vh; }
+      .edu-list { gap:10px; }
+      .edu-card { border-radius:20px; padding:13px 16px 14px; }
+      .edu-top { font-size:9px; letter-spacing:.14em; }
+      .edu-uni { gap:12px; margin-top:9px; padding-bottom:9px; }
+      .edu-ico { width:40px; border-radius:12px; }
+      .edu-uni small { font-size:9px; }
+      .edu-uni b { font-size:13px; margin-top:3px; }
+      .edu-title { font-size:19px; margin-top:9px; }
+      .edu-pills { display:none; }
+      .wk-head { left:6vw; top:13vh; gap:14px; }
+      .wk-arrows { display:none; }
+      .mk { min-height:0; }
+      .cn-stack { width:52px; height:44px; }
+      .cn-stack span { font-size:44px; }
+      .cn-line { width:56px; }
+      .wk-photo { right:-4vw; height:46vh; width:auto; }
+      .wk-photo img { width:auto !important; max-width:70vw !important; }
+      .wk-card { left:5vw; right:5vw; width:auto; top:auto; bottom:6vh; padding:20px; }
+      .wk-title { font-size:clamp(30px,9vw,44px); }
+      .wk-mock { left:auto; right:5vw; top:21vh; width:46vw; min-width:0; }
+      .wk-mock.photo { width:min(40vw,25vh); }
+      .wk-mock.photo.short { top:21vh; }
+      .mk { padding:12px; border-radius:18px; }
+      .g-svg { width:80%; }
+      .g-num { font-size:30px; margin-top:-9vw; }
+      .g-lab { font-size:8px; margin-top:3px; }
+      .rows { margin-top:10px; gap:5px; }
+      .rows li { font-size:9.5px; padding:7px 8px; border-radius:10px; }
+      .rows li span::before { display:none; }
+      .wk-desc { font-size:13px; margin-top:10px; }
+      .wk-top { margin-bottom:12px; }
+      .wk-stack { margin-top:12px; gap:6px; font-size:10.5px; }
+      .wk-stack span { padding:3px 9px; }
+      .wk-link { margin-top:14px; padding:10px 18px; font-size:13px; }
+      .jr-year { font-size:30vh; top:10vh; left:-2vw; }
+      .jr-photo { left:-8vw; height:52vh; }
+      .jr-copy { left:46vw; right:4vw; top:13vh; }
+      .jr-h { font-size:9vw; }
+      .jr-tl { left:46vw; top:36vh; width:50vw; }
+      .jr-ent { padding-left:22px; }
+      .jr-title { font-size:18px; }
+      .jr-sub { font-size:11px; }
+      .tk-copy { top:13vh; }
+      .tk-h { font-size:12vw; }
+      .tk-photo { height:56vh; }
+      .tk-photo img { max-width:70vw; }
+      .chip { padding:5px 10px; font-size:9px; }
+      .tk-band { height:46px; bottom:5vh; }
+      .tk-track { font-size:20px; }
+      .cards { grid-template-columns:repeat(2,1fr); }
+      .ct-giant { padding-right:0; align-items:flex-start; padding-top:20vh; }
+      .ct-giant h2 { font-size:17vw; }
+      .ct-bottom { flex-direction:column; align-items:flex-start; }
+      .ct-links { min-width:0; width:100%; gap:6px; font-size:12px; }
+      .ct-links a { padding-bottom:5px; }
+      .ct-form { left:5vw; right:5vw; top:11vh; width:auto; padding:16px 16px 14px; border-radius:20px; background:var(--red); }
+      .cf-sub { margin:6px 0 10px; font-size:12px; }
+      .cf-in { padding:10px 14px; font-size:13px; }
+      textarea.cf-in { height:56px; }
+      .cf-lab { margin:10px 0 6px; }
+      .cf-chips { margin-bottom:8px; gap:6px; }
+      .cf-chip span { padding:5px 11px; font-size:11px; }
+      .cf-btn { margin-top:10px; padding:12px 20px; }
+      .cf-note { display:none; }
+      .tportrait { height:58vh; width:min(38.6vh,70vw); }
+    }
+  .h1 .ln span{ }
+  .h1{ width:max-content; }
+  .wk-title.cyr{ line-height:1.18; }
+  .cyr{ font-family:'Oswald','Anton',sans-serif !important; font-weight:700; text-transform:uppercase; letter-spacing:.01em; }
+  .tk-h.cyr-h{ font-size:clamp(36px,4.4vw,80px); }
+  .tk-h .ln > span.cyr{ line-height:1.08; }
+  @media (max-width:820px){ .tk-h.cyr-h{ font-size:11vw; } }
+  .portrait.portrait-cut{ border-radius:0; object-fit:contain; object-position:bottom; -webkit-mask-image:none; mask-image:none; box-shadow:none; filter:none; }
+      /* ===== аудит: доступність, мобільні, рух ===== */
+    .sr-only { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    a:focus-visible, button:focus-visible, .cf-in:focus-visible { outline:2px solid var(--red); outline-offset:3px; }
+    body.on-red a:focus-visible, body.on-red button:focus-visible, .contact a:focus-visible, .contact button:focus-visible, .cf-in:focus-visible { outline-color:#fff; }
+    .cf-chip input:focus-visible + span { outline:2px solid #fff; outline-offset:2px; }
+    .legal { font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.75); margin-top:8px; }
+    .legal a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
+    @media (pointer:coarse) {
+      .links button, .lang button, .cf-chip, .top { position:relative; }
+      .links button::after, .lang button::after, .top::after, .cf-chip::after { content:""; position:absolute; inset:-8px -4px; }
+      .wk-arrows button { width:44px; height:44px; }
+    }
+    @media (max-width:820px) { .cf-in { font-size:16px; } }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto !important; }
+      *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+    }
+      /* ===== мобільна версія: компактний текст, більші фото, текст збоку від людини ===== */
+    @media (max-width:820px) {
+      /* hero */
+      .giant { font-size:23vw; }
+      .par-portrait { right:-24vw; height:63vh; }
+      .portrait { max-width:none; }
+      .hero-left { top:22vh; max-width:52vw; }
+      .h1 { font-size:10vw; }
+      .lead { font-size:11px; line-height:1.42; max-width:46vw; margin-top:10px; }
+      .hero-left .btn, .hero-left a, .hero-left button { font-size:12px; padding:10px 17px; margin-top:12px; }
+      /* about (секція 2): велика людина зліва, текст і цифри збоку */
+      .about-img { left:-17vw; height:70vh; transform-origin:left bottom; }
+      .about-img img { max-width:none; }
+      .about-copy { left:53vw; right:5vw; top:12vh; }
+      .about-text { font-size:14px; line-height:1.34; letter-spacing:0; font-weight:600; }
+      .stats { left:5vw; right:5vw; bottom:3vh; gap:7px; }
+      .stat { min-width:0; flex:1; padding:10px 10px 9px; border-radius:14px; }
+      .stat .num { font-size:25px; }
+      .stat .lab { font-size:7px; letter-spacing:.08em; margin-top:6px; }
+      /* освіта */
+      .edu { top:9vh; }
+      .edu-uni b { font-size:12px; }
+      .edu-title { font-size:17px; }
+      /* історія успіху: людина зліва, картка нижче й менша */
+      .wk-photo { right:auto; left:-15vw; height:60vh; }
+      .wk-photo img { max-width:none !important; }
+      .wk-mock { top:19vh; width:44vw; }
+      .wk-mock.photo { width:min(38vw,24vh); }
+      .wk-card { left:4vw; right:4vw; bottom:3vh; padding:14px 16px; }
+      .wk-title { font-size:clamp(24px,7.4vw,32px); }
+      .wk-desc { font-size:12px; margin-top:8px; line-height:1.4; }
+      .wk-stack { margin-top:9px; font-size:9.5px; }
+      .wk-link { margin-top:10px; padding:9px 16px; font-size:12px; }
+      /* шлях */
+      .jr-year { font-size:24vh; }
+      .jr-photo { left:-23vw; height:58vh; }
+      .jr-photo img { max-width:none; }
+      .jr-copy { left:54vw; right:4vw; top:13vh; }
+      .jr-h { font-size:7.2vw; }
+      .jr-tl { left:54vw; width:42vw; top:33vh; }
+      .jr-title { font-size:14.5px; }
+      .jr-sub { font-size:10px; }
+      /* експертиза */
+      .tk-h { font-size:9.5vw; }
+      .tk-h.cyr-h { font-size:8.6vw; }
+      .tk-photo { height:60vh; }
+      .chip { font-size:8.5px; padding:4px 9px; }
+      /* консультації / пакети */
+      .cs-h { font-size:clamp(28px,8.2vw,40px); }
+      .cs-lead { font-size:14px; }
+      .pk-h { font-size:clamp(30px,9vw,44px); }
+      /* контакти: людина справа, текст зліва */
+      .tportrait { height:47vh; width:min(31.4vh,58vw); right:-8vw; }
+      .ct-giant { padding-top:56vh; }
+      .ct-giant h2 { font-size:9.4vw; text-align:left; }
+      .ct-bottom { max-width:56vw; }
+      .ct-links { font-size:11px; }
+    }
+    @media (max-width:820px) and (max-height:780px) { .cf-sub { display:none; } .ct-giant { padding-top:63vh; } .hero-left { top:24vh; } }
+      /* ===== мобільний Hero: заголовок вгорі, текст і кнопка колонкою зліва (форма «Г»), портрет вище й більший, VIKTORIA нижче позаду ===== */
+    @keyframes heroFigIn { from { opacity:0; transform:translateX(16vw); } to { opacity:1; transform:none; } }
+    @keyframes heroWordIn { from { opacity:0; transform:translateX(-14vw); } to { opacity:1; transform:none; } }
+    @media (max-width:820px) {
+      .hero { --fig-h:50vh; }
+      .hero-left { top:92px; left:5vw; right:5vw; max-width:none; }
+      .hi { font-size:11.5px; margin-bottom:6px; animation-delay:.9s; }
+      .h1 { font-size:min(13vw,6.2vh); }
+      .h1 .l1 span { animation-delay:1.05s; }
+      .h1 .l2 span { animation-delay:1.25s; }
+      .lead { font-size:10.5px; line-height:1.42; max-width:min(36vw,160px); margin-top:12px; animation-delay:1.5s; }
+      .btns { margin-top:12px; animation-delay:1.65s; }
+      .hero-left .btn { margin-top:0; }
+      .scroll-hint { animation-delay:2.3s; }
+      .par-giant { top:var(--giant-top,60vh); left:0; right:auto; width:100%; display:flex; justify-content:center; }
+      .giant { font-size:var(--giant-fs,29vw); line-height:.9; animation:heroWordIn 1.4s cubic-bezier(.2,.75,.2,1) .8s both; }
+      .giant .ch i { transform:none; animation:none; }
+      .par-portrait { right:0; left:auto; bottom:0; height:var(--fig-h); width:calc(var(--fig-h) * .6657); }
+      .portrait { height:100%; width:100%; max-width:none; opacity:0; transform:none; animation:heroFigIn 1.3s cubic-bezier(.22,.8,.2,1) .1s forwards; }
+      .portrait-wink { height:100%; width:100%; max-width:none; }
+    }
+      /* ===== мобільна «Про мене»: крупний текст «Г», картки-уголок біля ліктя ===== */
+    @media (max-width:820px) {
+      .about-img { left:-22vw; height:68vh; }
+      .about-copy { left:6vw; right:6vw; top:11vh; }
+      .about-text { font-size:clamp(15px,5vw,22px); line-height:1.27; text-align:left; letter-spacing:0; word-spacing:0; }
+      .about-text::before { content:""; float:left; width:50vw; height:44vh; shape-outside:polygon(0 19vh, 100% 19vh, 100% 100%, 0 100%); }
+      .about-text.nofloat::before { display:none; }
+      .stats { display:grid; grid-template-columns:1fr 1fr; gap:8px; left:auto; right:5vw; width:49vw; bottom:5vh; }
+      .stat { min-width:0; padding:10px 11px 9px; }
+      .stat:nth-child(3) { grid-column:1 / -1; }
+      .stat .num { font-size:27px; }
+      .stat .lab { font-size:8.5px; line-height:1.25; letter-spacing:.05em; color:#1d1a1d; font-weight:700; margin-top:6px; }
+    }
+      /* ===== мобільна «Історія успіху»: дівчина справа над карткою, блок з показником зліва, лічильник вище ===== */
+    @media (max-width:820px) {
+      .wk-head { top:8vh; }
+      .wk-photo { left:auto; right:-1vw; bottom:var(--wk-bottom,28vh); height:var(--wk-fig,38vh); width:auto; }
+      .wk-photo img { max-width:none !important; height:100% !important; width:auto !important; object-position:bottom right !important; }
+      .wk-mock { left:5vw; right:auto; top:var(--wk-mock-top,15vh); width:44vw; }
+      .wk-mock.photo { width:min(38vw,24vh); }
+      .wk-mock.photo.short { top:var(--wk-mock-top,15vh); }
+    }
+      /* ===== мобільний «Шлях»: заголовок зверху, таймлайн справа, дівчина зліва на повний зріст обличчя, рік за її плечем ===== */
+    @media (max-width:820px) {
+      .jr-copy { left:5vw; right:5vw; top:8vh; }
+      .jr-h { position:absolute; left:0; top:var(--jr-h-top,200px); font-size:min(13.6vw,7vh); }
+      .jr-tag { margin-bottom:0; }
+      .jr-year { top:var(--jr-year-top,30vh); left:auto; right:1vw; font-size:var(--jr-year-fs,26vw); }
+      .jr-photo { left:-7.5vw; bottom:0; height:var(--jr-fig,48vh); }
+      .jr-photo img { max-width:none; height:100%; width:auto; }
+      .jr-tl { left:var(--jr-tl-left,56vw); top:var(--jr-tl-top,24vh); width:calc(96vw - var(--jr-tl-left,56vw)); height:auto; }
+      .jr-ent { padding-left:20px; }
+      .jr-ent:nth-child(2) { top:0 !important; }
+      .jr-ent:nth-child(3) { top:var(--jr-step,16vh) !important; }
+      .jr-ent:nth-child(4) { top:calc(var(--jr-step,16vh) * 2) !important; }
+      .jr-line { height:var(--jr-line,34vh); }
+      .jr-title { font-size:13.5px; }
+      .jr-sub { font-size:10px; line-height:1.3; }
+      .jr-when { font-size:9px; letter-spacing:.12em; }
+    }
+  
+  /* ===== mobile: контакти на двох сторінках — 1) форма заявки, 2) «На зв’язку» з дівчиною ===== */
+  @media (max-width:820px){
+    #wrapB { height:360vh; }
+    .ct-form { top:14vh; }
+    .ct-form { opacity:0; visibility:hidden; }
+    .ct-cta { display:inline-flex !important; align-items:center; gap:8px; position:absolute; left:5vw; top:31vh; z-index:46; border:0; border-radius:999px; background:#fff; color:var(--red); padding:13px 22px; font:700 14px 'Inter',sans-serif; box-shadow:0 14px 26px -12px rgba(0,0,0,.45); cursor:pointer; }
+    .ct-cta b { font-weight:700; }
+    .ct-giant { padding-top:18vh !important; align-items:flex-start; }
+    .ct-giant h2 { font-size:12.5vw !important; text-align:left; white-space:nowrap; } .ct-giant h2 br { display:none; }
+    .tportrait { height:64vh !important; width:min(42.7vh,78vw) !important; right:-14vw !important; }
+    .ct-bottom { max-width:60vw !important; } .email .e1, .email .e2 { font-size:clamp(34px,10.2vw,44px) !important; line-height:.98; } .email .e1 { text-shadow:none; } .email .e2 { -webkit-text-stroke:1.6px #fff !important; }
+    .ct-tag { font-size:10px; }
+  }
+
+  /* ===== форма заявки: підписи, ім’я + телефон в один ряд, ел. пошта, більше повітря ===== */
+  .ct-form .cf-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px 12px; }
+  .ct-form .cf-f { display:flex; flex-direction:column; gap:7px; min-width:0; }
+  .ct-form .cf-f.full { grid-column:1 / -1; }
+  .ct-form .cf-l { font:600 12.5px 'Inter',sans-serif; letter-spacing:.01em; color:rgba(255,255,255,.92); }
+  .ct-form .cf-l i { font-style:normal; color:#ffb3c6; margin-left:2px; }
+  .ct-form .cf-in { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.26); border-radius:14px; padding:14px 15px; font-size:15px; }
+  .ct-form .cf-in:focus { background:rgba(255,255,255,.16); border-color:#fff; box-shadow:0 0 0 4px rgba(255,255,255,.12); }
+  .ct-form .cf-lab { margin:20px 0 10px; font-size:10px; letter-spacing:.18em; }
+  .ct-form .cf-chips { gap:8px; margin-bottom:18px; }
+  .ct-form .cf-chip span { padding:9px 15px; font-size:12.5px; }
+  .ct-form .cf-msg-f { margin-top:2px; }
+  .ct-form textarea.cf-in { height:92px; }
+  .ct-form .cf-btn { margin-top:22px; padding:16px 24px; }
+  .ct-form .cf-note { margin-top:12px; }
+  @media (max-width:820px){
+    .ct-form { padding:22px 18px 18px !important; }
+    .ct-form .cf-title { margin-bottom:2px; }
+    .ct-form .cf-sub { margin:8px 0 18px; }
+  }
+  @media (max-width:820px) and (max-height:760px){
+    .ct-form { top:98px !important; padding:18px 16px 14px !important; }
+    .ct-form .cf-grid { gap:12px 10px; } .ct-form .cf-title { margin-bottom:14px; }
+    .ct-form .cf-in { padding:11px 13px; }
+    .ct-form .cf-lab { margin:14px 0 8px; } .ct-form .cf-chips { margin-bottom:12px; } .ct-form .cf-chip span { padding:7px 13px; }
+    .ct-form textarea.cf-in { height:64px; } .ct-form .cf-btn { margin-top:16px; padding:14px 24px; } .ct-form .cf-note { margin-top:8px; }
+  }
+
+  /* ===== мобільний «Про мене»: цифри колонкою справа (15 / 1000), широка плашка «3 в 1» знизу ===== */
+  @media (max-width:820px){
+    .stats { display:flex !important; flex-direction:column; align-items:flex-end; gap:2.6vh !important; left:auto !important; right:5vw !important; width:50vw !important; bottom:4.5vh !important; }
+    .stats .stat { width:100%; box-sizing:border-box; min-height:12.5vh; padding:13px 14px 12px !important; border-radius:18px; display:flex; flex-direction:column; justify-content:center; }
+    .stats .stat:nth-child(1), .stats .stat:nth-child(2) { width:62%; }
+    .stats .stat .num { font-size:clamp(30px,9.4vw,40px) !important; }
+    .stats .stat .lab { font-size:8.5px !important; margin-top:7px !important; }
+  }
+
+  /* ===== мобільні контакти: блок @VIKTORIA піднято, рівні відступи кнопка → email → посилання ===== */
+  @media (max-width:820px){
+    .ct-bottom { position:absolute !important; left:5vw; right:auto; top:calc(31vh + 46px + 5.5vh); display:flex; flex-direction:column; align-items:flex-start; gap:5.5vh !important; width:62vw; max-width:62vw !important; }
+    .ct-bottom .ct-links { margin-top:0; }
+  }
+
+  /* ===== DE: блок Quick links під формою ===== */
+  .ct-ql { margin-top:20px; padding-top:16px; border-top:1px solid rgba(255,255,255,.22); text-align:center; }
+  .ct-ql-h { display:block; font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:rgba(255,255,255,.8); margin-bottom:12px; }
+  .ct-ql-l { display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; }
+  .ct-ql-l a { color:rgba(255,255,255,.92); font-size:13px; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.3); padding-bottom:2px; }
+  .ct-ql-l a:hover { border-color:#fff; }
+  @media (max-width:820px){ .ct-ql { margin-top:14px; padding-top:12px; } .ct-ql-h { margin-bottom:8px; font-size:10px; } .ct-ql-l { gap:6px 14px; } .ct-ql-l a { font-size:12px; } }
+
+  @media (min-width:821px){
+    .ct-form { top:9vh; padding:20px 24px 16px; }
+    .ct-form .cf-grid { gap:12px 12px; } .ct-form .cf-sub { margin:6px 0 14px; }
+    .ct-form .cf-in { padding:11px 14px; } .ct-form .cf-lab { margin:14px 0 8px; } .ct-form .cf-chips { margin-bottom:12px; }
+    .ct-form .cf-chip span { padding:7px 14px; } .ct-form textarea.cf-in { height:68px; } .ct-form .cf-btn { margin-top:14px; padding:14px 24px; } .ct-form .cf-note { margin-top:8px; }
+    .ct-ql { margin-top:12px; padding-top:10px; } .ct-ql-h { margin-bottom:6px; }
+  }
+
+  @media (min-width:821px) and (max-height:800px){
+    .ct-form { top:11vh; padding:16px 22px 12px; } .ct-form .cf-sub { display:none; } .ct-ql-h { display:none; } .ct-ql { margin-top:8px; padding-top:8px; }
+    .ct-form .cf-grid { gap:9px 10px; } .ct-form .cf-in { padding:9px 13px; } .ct-form .cf-lab { margin:10px 0 6px; } .ct-form .cf-chips { margin-bottom:8px; }
+    .ct-form textarea.cf-in { height:48px; } .ct-form .cf-btn { margin-top:10px; padding:12px 24px; } .ct-form .cf-note { display:none; }
+  }
+
+  /* ===== аудит: iOS не збільшує сторінку (поля ≥16px), зона натискання ≥44px без зміни вигляду ===== */
+  @media (max-width:820px){
+    .ct-form .cf-in, .cf-in { font-size:16px; }
+    .cf-chip, .ct-ql-l a, .wk-link { position:relative; }
+    .cf-chip::after, .ct-ql-l a::after, .wk-link::after { content:""; position:absolute; left:-4px; right:-4px; top:50%; height:44px; transform:translateY(-50%); }
+  }
+  .cf-note a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+</style>
+</head>
+<body class="framed">
+
+<div class="cur-dot" id="cur-dot"></div>
+<div class="cur-ring" id="cur-ring"></div>
+
+<!-- NAV (общий) -->
+<header class="nav" id="nav" data-state="hero">
+  <button class="logo" onclick="scrollToY(0)">VIKTORIA ARABADZHI<sup>*</sup></button>
+  <nav class="links">
+    <button id="n-about" onclick="goA(2)">Про мене</button>
+    <button id="n-work" onclick="goA(3.6)">Кейси</button>
+    <button id="n-journey" onclick="goA(7.9)">Шлях</button>
+    <button id="n-toolkit" onclick="goA(12.1)">Експертиза</button>
+    <button id="n-packages" onclick="scrollToY(topOf(document.getElementById('pkw')) + innerHeight * 0.9)">Пакети</button>
+    <button id="n-awards" onclick="goWrap('B', 0)">Досягнення</button>
+    <button id="n-contact" onclick="goWrap('B', 'c')">Контакти</button>
+  </nav>
+  <div class="lang" aria-label="Language">
+    <button data-l="uk" onclick="setLang('uk')" title="Українська">UA</button>
+    <button data-l="ru" onclick="setLang('ru')" title="Русский">RU</button>
+    <button data-l="de" onclick="setLang('de')" title="Deutsch">DE</button>
+  </div>
+</header>
+
+<!-- ============ БЛОКИ 1–2: HERO → ABOUT ============ -->
+<main id="wrapA">
+  <div class="stage" id="stageA">
+
+    <section class="layer hero" id="hero">
+      <div class="fx" id="fx-right">
+        <div class="par par-giant"><div class="giant" id="giant"></div></div>
+        <div class="par par-portrait">
+          <img class="portrait portrait-cut" src="assets/img/hero.webp" alt="Портрет Viktoria Arabadzhi" width="900" height="1352" fetchpriority="high" decoding="async" />
+          <img class="portrait-wink" src="assets/img/hero-wink.webp" alt="" aria-hidden="true" width="900" height="1352" decoding="async" />
+        </div>
+      </div>
+
+      <div class="fx" id="fx-left" style="pointer-events:none">
+        <div class="hero-left" style="pointer-events:auto">
+          <p class="hi">Привіт, я Viktoria Arabadzhi —</p>
+          <h1 class="h1">
+            <span class="ln l1"><span>BUSINESS</span></span>
+            <span class="ln l1"><span class="cyr">ЗАВДЯКИ</span></span>
+            <span class="ln l2"><span class="cyr">ПСИХОЛОГІЇ.</span></span>
+          </h1>
+          <p class="lead">Допомагаю людям і бізнесу перетворювати амбіції на чіткі стратегії. Створюємо персональний план розвитку, знаходимо нові точки росту та впевнено рухаємось до цілей.</p>
+          <div class="btns">
+            <a class="btn red" href="#contact" onclick="event.preventDefault();goWrap('B', 1)">Записатись на сесію</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint mono" id="hint">SCROLL ↓</div>
+    </section>
+
+    <section class="layer about" id="about">
+      <div class="about-img" id="about-img">
+        <img class="about-photo" alt="Viktoria Arabadzhi у чорному жакеті з брошкою у формі контуру України" width="900" height="1350" decoding="async" />
+        <img class="about-hands on" src="assets/img/about-hands.webp" alt="" aria-hidden="true" width="900" height="1350" decoding="async" />
+      </div>
+
+      <div class="about-copy">
+        <p class="tag mono" id="about-tag">[01] — Про мене</p>
+        <p class="about-text" id="about-text">
+          Від держслужби й права — до власного <b data-hl>бізнесу</b> в Німеччині та написання книги. Як <b data-hl>коуч,</b> допомагаю сміливо змінювати <b data-hl>вектор,</b> долати страхи та будувати системний розвиток у житті й справі.
+        </p>
+      </div>
+
+
+      <div class="edu" id="edu">
+        <p class="tag mono" id="edu-tag">[02] — Освіта</p>
+        <div class="edu-list">
+          <div class="edu-card dark">
+            <div class="edu-top"><span>01</span></div>
+            <div class="edu-uni"><div class="edu-ico"><svg viewBox="0 0 24 24"><path d="M5 5v3.5a7 7 0 0014 0V5M12 3v18M8.5 21h7"/></svg></div><div><b>Запорізький національний університет (ЗНУ)</b></div></div>
+            <div class="edu-title">Соціологія та психологія</div>
+            <div class="edu-pills"><span>Ступінь психології</span><span>Основи коучингу</span></div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-top"><span>02</span></div>
+            <div class="edu-uni"><div class="edu-ico"><svg viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7l-3 7a3.2 3.2 0 006 0L5 7zM19 7l-3 7a3.2 3.2 0 006 0l-3-7z"/></svg></div><div><b>Університет сучасних знань, Київ</b></div></div>
+            <div class="edu-title">Правознавство</div>
+            <div class="edu-pills"><span>Спеціаліст</span><span>Юрист</span></div>
+          </div>
+          <div class="edu-card dark">
+            <div class="edu-top"><span>03</span></div>
+            <div class="edu-uni"><div class="edu-ico"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-2.9 7.6-7 9.5-4.1-1.9-7-5.2-7-9.5V6l7-3z"/><circle cx="12" cy="11.5" r="2.6"/><path d="M12 7.6v1.2M12 14.2v1.2M8.1 11.5h1.2M14.7 11.5h1.2"/></svg></div><div><b>Донецький національний університет імені Василя Стуса</b></div></div>
+            <div class="edu-title">Організація перевезень та митна справа</div>
+            <div class="edu-pills"><span>Бакалавр</span><span>Митна справа</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><div class="num" data-to="15" data-dec="0" data-pre="" data-suf="+"></div><div class="lab mono">РОКІВ ЕКСПЕРТИЗИ</div></div>
+        <div class="stat"><div class="num" data-to="1000" data-dec="0" data-pre="" data-suf="+"></div><div class="lab mono">УЧНІВ ТА КЛІЄНТІВ</div></div>
+        <div class="stat"><div class="num" data-to="3" data-dec="0" data-pre="" data-suf="" data-tail=" в 1"></div><div class="lab mono">ПРАВО · БІЗНЕС · ПСИХОЛОГІЯ</div></div>
+      </div>
+    </section>
+
+    <!-- 3 — WORK -->
+    <section class="layer work" id="work">
+      <div class="wk-head">
+        <p class="tag mono" id="wk-tag">[03] — ІСТОРІЯ УСПІХУ</p>
+        <div class="cn-stack" id="cn-stack"></div>
+        <span class="cn-total">/ 03</span>
+        <span class="cn-line"><i id="cn-fill"></i></span>
+      </div>
+      <div class="wk-arrows"><button onclick="wkGo(-1)" aria-label="Назад">‹</button><button onclick="wkGo(1)" aria-label="Далі">›</button></div>
+
+      <div class="wk-photo" id="wk-photo">
+        <img id="wk-img" alt="Viktoria Arabadzhi жестом пояснює під час розмови" width="843" height="1264" decoding="async" />
+      </div>
+
+      <div id="wk-items"></div>
+    </section>
+
+    <!-- 4 — JOURNEY -->
+    <section class="layer journey" id="journey">
+      <div class="jr-year" id="jr-year"></div>
+
+      <div class="jr-photo" id="jr-photo">
+        <img class="jr-img" alt="Viktoria Arabadzhi у чорному жакеті усміхається" width="900" height="1350" decoding="async" />
+      </div>
+
+      <div class="jr-copy">
+        <p class="tag mono jr-tag" id="jr-tag">[04] — ЕТАПИ СТАНОВЛЕННЯ</p>
+        <h2 class="jr-h">
+          <span class="ln"><span class="cyr">СИЛА</span></span>
+          <span class="ln r"><span class="cyr">ДОСВІДУ.</span></span>
+        </h2>
+      </div>
+
+      <div class="jr-tl" id="jr-tl"><i class="jr-line" id="jr-line"></i></div>
+    </section>
+
+    <!-- 4b — TOOLKIT -->
+    <section class="layer toolkit" id="toolkit">
+      <div class="tk-copy">
+        <p class="tag mono tk-tag" id="tk-tag">[05] — ІНСТРУМЕНТИ ТА ОПОРИ</p>
+        <h2 class="tk-h cyr-h">
+          <span class="ln"><span class="cyr">СИСТЕМА</span></span>
+          <span class="ln"><span class="cyr">НАВКОЛО <b class="r">ВАС.</b></span></span>
+        </h2>
+      </div>
+
+      <div class="tk-orbit" id="tk-orbit"></div>
+
+      <div class="tk-photo" id="tk-photo">
+        <img class="tk-img" alt="Viktoria Arabadzhi у чорному жакеті зі схрещеними руками" width="864" height="1240" decoding="async" />
+      </div>
+
+      <div class="tk-band"><div class="tk-track cyr" id="tk-track"></div></div>
+    </section>
+
+    <svg class="edge" id="edge" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <line id="edge-line" x1="-35" y1="0" x2="-65" y2="100"/>
+      <line id="edge-line2" x1="-35" y1="0" x2="-65" y2="100"/>
+      <line id="edge-line3" x1="-35" y1="0" x2="-65" y2="100"/>
+      <line id="edge-line4" x1="-35" y1="0" x2="-65" y2="100"/>
+    </svg>
+  </div>
+</main>
+
+<!-- ============ БЛОКИ 3–4: AWARDS → CONTACT ============ -->
+<!-- ============ КОНСУЛЬТАЦІЇ ============ -->
+<div class="cp" id="wrapC">
+<section class="cs" id="consult">
+  <div class="cs-head rv">
+    <p class="tag mono">ІНДИВІДУАЛЬНІ КОНСУЛЬТАЦІЇ</p>
+    <h2 class="cs-h cyr"><span>ЗНАЙДІТЬ ЯСНІСТЬ.</span><span>ПРИЙМІТЬ РІШЕННЯ.</span><span class="r">ВИЗНАЧТЕ НАСТУПНИЙ КРОК.</span></h2>
+  </div>
+  <p class="cs-lead rv">Індивідуальні консультації для тих, хто хоче розібратися у складній життєвій ситуації, бізнесі, кар’єрі чи стосунках.</p>
+  <div class="cs-grid">
+    <div class="cs-topics">
+      <p class="cs-sub mono rv">З ЧИМ МОЖНА ЗВЕРНУТИСЯ</p>
+        <div class="cs-topic rv" style="--d:0.0s"><div class="cs-ico"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg></div><h3>Бізнес та підприємництво</h3><p>Складнощі в управлінні, професійні кризи, розвиток бізнесу, ухвалення стратегічних рішень.</p></div>
+        <div class="cs-topic rv" style="--d:0.1s"><div class="cs-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1 5.1-2.1z"/></svg></div><h3>Кар’єра та самореалізація</h3><p>Зміна професії, пошук нового напряму, професійна невизначеність, вибір подальшого шляху.</p></div>
+        <div class="cs-topic rv" style="--d:0.2s"><div class="cs-ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.2"/><circle cx="15" cy="12" r="5.2"/></svg></div><h3>Стосунки</h3><p>Складні ситуації, особисті межі, внутрішні суперечності та важливі рішення.</p></div>
+        <div class="cs-topic rv" style="--d:0.3s"><div class="cs-ico"><svg viewBox="0 0 24 24"><path d="M4 4v16M4 12h14M14 7l5 5-5 5"/></svg></div><h3>Життєві зміни та переїзд</h3><p>Адаптація до нового середовища, втрата звичних орієнтирів, пошук внутрішньої опори.</p></div>
+    </div>
+    <aside class="cs-card rv" style="--d:0.15s">
+      <span class="cs-lab mono">ЩО ВИ ОТРИМАЄТЕ</span>
+      <ul class="pk-list"><li>Розуміння своєї ситуації та її причин.</li><li>Можливість подивитися на проблему під іншим кутом.</li><li>Виявлення внутрішніх перешкод і суперечностей.</li><li>Розуміння можливих варіантів рішення.</li><li>Визначення наступного кроку.</li></ul>
+      <div class="cs-fmt">
+        <span class="cs-lab mono">ФОРМАТ КОНСУЛЬТАЦІЙ</span>
+        <div class="cs-opts">
+          <div class="cs-opt"><b>60 хв</b><span>Коротка консультація</span><em>€80</em></div>
+          <div class="cs-opt"><b>90 хв</b><span>Розширена консультація</span><em>€110</em></div>
+        </div>
+        <p class="cs-note">Онлайн або очно в Лейпцигу. Вартість попередня, потребує узгодження зі спеціалістом.</p>
+      </div>
+      <button class="cs-btn" onclick="pkPick(0)">Записатися на консультацію ↗</button>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ ПАКЕТИ ПОСЛУГ ============ -->
+<div class="pkw" id="pkw">
+<section class="pk" id="packages">
+  <div class="pk-head rv">
+    <p class="tag mono">[06] — ПАКЕТИ ПОСЛУГ</p>
+    <h2 class="pk-h cyr"><span>ФОРМАТИ</span><span class="r">СПІВПРАЦІ.</span></h2>
+  </div>
+  <div class="pk-grid">
+        <article class="pk-card r rv" style="--d:0.0s">
+          <div class="pk-top mono"><span>01</span><span class="pk-arr">↗</span></div>
+          <h3 class="pk-title cyr">БІЗНЕС ТА ВИКЛАДАННЯ</h3>
+          <p class="pk-sub">Відкриття студій та тренерство</p>
+          <div class="pk-meta"><span class="pk-lab mono">ФОРМАТ</span><p>онлайн та офлайн «Бізнес-система»</p></div>
+          <div class="pk-meta"><span class="pk-lab mono">РІВЕНЬ</span><p>для майстрів, тренерів і власників салонів</p></div>
+          <div class="pk-meta grow"><span class="pk-lab mono">ЩО ВСЕРЕДИНІ</span>
+            <ul class="pk-list"><li>Інструкторський курс: запуск власних програм</li><li>Відкриття студії з нуля та фінансова модель</li><li>Регламенти, найм і навчання команди</li><li>Автоматизація та корпоративні навчання</li></ul></div>
+          <div class="pk-foot">
+            <div class="pk-price sm">За індивідуальним запитом</div>
+            <button class="pk-btn" onclick="pkPick(0)">Обрати формат ↗</button>
+          </div>
+        </article>
+        <article class="pk-card d rv" style="--d:0.12s">
+          <div class="pk-top mono"><span>02</span><span class="pk-arr">↗</span></div>
+          <h3 class="pk-title cyr">БІЗНЕС-СУПРОВІД</h3>
+          <p class="pk-sub">Стратегія, система та партнерство</p>
+          <div class="pk-meta"><span class="pk-lab mono">ФОРМАТ</span><p>індивідуальний бізнес-супровід</p></div>
+          <div class="pk-meta"><span class="pk-lab mono">РІВЕНЬ</span><p>для підприємців, партнерів і керівників</p></div>
+          <div class="pk-meta grow"><span class="pk-lab mono">ЩО ВСЕРЕДИНІ</span>
+            <ul class="pk-list"><li>Психологія відносин у бізнесі та партнерстві</li><li>Вихід із ручного керування в автономну систему</li><li>Юридична та фінансова опора бізнесу в ЄС</li><li>Подолання криз, релокації та вигорання</li></ul></div>
+          <div class="pk-foot">
+            <div class="pk-price sm">За індивідуальним запитом</div>
+            <button class="pk-btn" onclick="pkPick(1)">Обрати формат ↗</button>
+          </div>
+        </article>
+        <article class="pk-card rv" style="--d:0.24s">
+          <div class="pk-top mono"><span>03</span><span class="pk-arr">↗</span></div>
+          <h3 class="pk-title cyr">NAIL-КУРСИ В ЄС</h3>
+          <p class="pk-sub">Практичні курси для майстрів</p>
+          <div class="pk-meta"><span class="pk-lab mono">ФОРМАТ</span><p>1–3 дні, офлайн у групах / індивідуально</p></div>
+          <div class="pk-meta"><span class="pk-lab mono">РІВЕНЬ</span><p>від новачків з нуля до майстрів із досвідом</p></div>
+          <div class="pk-meta grow"><span class="pk-lab mono">ЩО ВСЕРЕДИНІ</span>
+            <ul class="pk-list"><li>Базовий курс для новачків з нуля (3 дні)</li><li>Підвищення: апаратний, комбі, педикюр</li><li>Спецкурси: «Salon Version», «Чистий комбі», «Ideal»</li><li>Практика на моделях та видача сертифіката</li></ul></div>
+          <div class="pk-foot">
+            <div class="pk-price">від 300 €</div><div class="pk-note">+ 19% ПДВ · доступна розстрочка</div>
+            <a class="pk-btn" href="https://nagel-pro-shop.de/ru/pages/kursubersicht" target="_blank" rel="noopener noreferrer">Обрати формат ↗</a>
+          </div>
+        </article>
+  </div>
+</section>
+</div>
+</div>
+<svg id="cp-edge"><line id="cp-line" x1="0" y1="0" x2="0" y2="0"/></svg>
+
+<main id="wrapB">
+  <div class="stage" id="stageB">
+
+    <section class="layer awards" id="awards">
+      <div>
+        <p class="aw-tag mono">[07] — ДОСЯГНЕННЯ ТА РЕЗУЛЬТАТИ</p>
+        <div class="cards">
+          <div class="pcard r"><div class="big">15<sup>+</sup></div><div class="pl mono">РОКІВ ДОСВІДУ В БІЗНЕСІ</div></div>
+          <div class="pcard d"><div class="big">300<sup>+</sup></div><div class="pl mono">ГОДИН КОУЧИНГУ ТА СТРАТЕГІЙ</div></div>
+          <div class="pcard r"><div class="big">15<sup>+</sup></div><div class="pl mono">ВИПУСКНИЦЬ ТРЕНЕРСЬКИХ ПРОГРАМ</div></div>
+          <div class="pcard d"><div class="big">100<sup>%</sup></div><div class="pl mono">СИСТЕМНІСТЬ ТА ПСИХОЛОГІЯ ПАРТНЕРСТВА</div></div>
+        </div>
+      </div>
+
+      <div class="aw-mid">
+        <div class="carousel-scene" id="carousel-scene"><div class="carousel-ring" id="carousel-ring"></div></div>
+      </div>
+
+      <div class="aw-hint mono">ГОРТАЙТЕ ВНИЗ ДЛЯ ПЕРЕХОДУ ↓</div>
+    </section>
+
+    <section class="layer contact" id="contact">
+      <div class="ct-giant"><h2 class="cyr">НА<br/> ЗВ’ЯЗКУ</h2></div>
+    </section>
+
+    <!-- текст контактов — слой выше портрета, режется той же шторкой -->
+    <section class="layer contact contact-fg" id="contact-fg">
+      <p class="ct-tag mono">[08] — КОНТАКТИ</p>
+      <button type="button" class="ct-cta" onclick="goWrap('B', 1)"><span>Залишити заявку</span> <b aria-hidden="true">↗</b></button>
+
+      <form class="ct-form" id="ct-form" novalidate autocomplete="on" onsubmit="return sendForm(event)">
+        <div class="hp-wrap" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label>Website<input type="text" name="website" id="cf-hp" tabindex="-1" autocomplete="off" /></label></div>
+        <div class="cf-body">
+          <span class="cf-title cyr">ЗАЛИШИТИ ЗАЯВКУ</span>
+          <p class="cf-sub">Розкажіть коротко, що вас цікавить, і я зв’яжусь з вами.</p>
+          <div class="cf-grid">
+            <div class="cf-f"><label class="cf-l" for="cf-name">Ім’я <i aria-hidden="true">*</i></label><input class="cf-in" id="cf-name" name="name" type="text" maxlength="100" placeholder="Ваше ім’я" autocomplete="name" aria-required="true" /></div>
+            <div class="cf-f"><label class="cf-l" for="cf-phone">Телефон <i aria-hidden="true">*</i></label><input class="cf-in" id="cf-phone" name="phone" type="tel" inputmode="tel" maxlength="30" placeholder="+49 …" autocomplete="tel" aria-required="true" /></div>
+            <div class="cf-f full"><label class="cf-l" for="cf-email">Ел. пошта <i aria-hidden="true">*</i></label><input class="cf-in" id="cf-email" name="email" type="email" inputmode="email" maxlength="150" placeholder="name@email.com" autocomplete="email" aria-required="true" /></div>
+          </div>
+          <div class="cf-lab mono" id="cf-topic-lab">Напрям</div>
+          <div class="cf-chips" role="radiogroup" aria-labelledby="cf-topic-lab">
+            <label class="cf-chip"><input type="radio" name="topic" value="Консультація" checked /><span>Консультація</span></label>
+            <label class="cf-chip"><input type="radio" name="topic" value="Коучинг" /><span>Коучинг</span></label>
+            <label class="cf-chip"><input type="radio" name="topic" value="Навчання" /><span>Навчання</span></label>
+            <label class="cf-chip"><input type="radio" name="topic" value="Інше" /><span>Інше</span></label>
+          </div>
+          <div class="cf-f cf-msg-f"><label class="cf-l" for="cf-msg">Повідомлення</label><textarea class="cf-in" id="cf-msg" name="message" maxlength="1000" placeholder="Коротко про ваш запит"></textarea></div>
+          <button class="cf-btn" type="submit">Надіслати заявку ↗</button>
+          <p class="cf-note">Надсилаючи заявку, ви погоджуєтесь на <a href="privacy.html" target="_blank" rel="noopener noreferrer">обробку контактних даних</a>.</p>
+        </div>
+        <div class="cf-done" role="status" aria-live="polite">
+          <div class="ok">✓</div>
+          <span class="cf-title cyr">ДЯКУЮ!</span>
+          <p id="cf-done-text">Заявку отримано. Я зв’яжусь з вами найближчим часом.</p>
+        </div>
+      </form>
+
+      <div class="ct-bottom">
+        <div>
+          <button class="email" onclick="copyEmail()" title="Натисніть, щоб скопіювати">
+            <div class="e1">@VIKTORIA_</div>
+            <div class="e2">ARABADZHI_</div>
+          </button>
+          <p id="copy-hint" class="mono">© 2026 VIKTORIA ARABADZHI · НАТИСНІТЬ, ЩОБ СКОПІЮВАТИ</p>
+          <p class="legal mono"><a href="impressum.html">Impressum</a> · <a href="privacy.html">Політика конфіденційності</a></p>
+        </div>
+
+        <div class="ct-links">
+          <a href="https://www.instagram.com/viktoria_arabadzhi_/" target="_blank" rel="noopener noreferrer"><span>Instagram · Коучинг</span><span>↗</span></a>
+          <a href="https://www.instagram.com/nagelmanafaktur/" target="_blank" rel="noopener noreferrer"><span>Nagel Manufaktur</span><span>↗</span></a>
+          <!-- TODO: вказати реальне посилання на книгу замість href="#" -->
+          <a href="#"><span>Книга «Між двома світами»</span><span>↗</span></a>
+          <button class="top" onclick="scrollToY(0)">НАГОРУ ↑</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="tportrait" id="tportrait">
+      <img class="tp-img" alt="Viktoria Arabadzhi показує великий палець угору" width="900" height="1352" decoding="async" />
+    </div>
+  </div>
+</main>
+
+<script>
+/* ===== i18n: uk (за замовчуванням) / ru / de ===== */
+const I18N = {"Телефон": {"ru": "Телефон", "de": "Telefon"}, "Ел. пошта": {"ru": "Эл. почта", "de": "E-Mail"}, "Залишити заявку": {"ru": "Оставить заявку", "de": "Anfrage senden"}, "Політика конфіденційності": {"ru": "Политика конфиденциальности", "de": "Datenschutzerklärung"}, "Про мене": {"ru": "Обо мне", "de": "Über mich"}, "Кейси": {"ru": "Кейсы", "de": "Fälle"}, "Шлях": {"ru": "Путь", "de": "Werdegang"}, "Експертиза": {"ru": "Экспертиза", "de": "Expertise"}, "Досягнення": {"ru": "Достижения", "de": "Erfolge"}, "Контакти": {"ru": "Контакты", "de": "Kontakt"}, "Привіт, я Viktoria Arabadzhi —": {"ru": "Привет, я Viktoria Arabadzhi —", "de": "Hallo, ich bin Viktoria Arabadzhi —"}, "ЗАВДЯКИ": {"ru": "БЛАГОДАРЯ", "de": "DANK"}, "ПСИХОЛОГІЇ.": {"ru": "ПСИХОЛОГИИ.", "de": "PSYCHOLOGIE."}, "Допомагаю людям і бізнесу перетворювати амбіції на чіткі стратегії. Створюємо персональний план розвитку, знаходимо нові точки росту та впевнено рухаємось до цілей.": {"ru": "Помогаю людям и бизнесу превращать амбиции в чёткие стратегии. Создаём персональный план развития, находим новые точки роста и уверенно движемся к целям.", "de": "Ich helfe Menschen und Unternehmen, Ambitionen in klare Strategien zu verwandeln. Wir erstellen einen persönlichen Entwicklungsplan, finden neue Wachstumspunkte und gehen sicher auf die Ziele zu."}, "Записатись на сесію": {"ru": "Записаться на сессию", "de": "Session buchen"}, "[01] — Про мене": {"ru": "[01] — Обо мне", "de": "[01] — Über mich"}, "РОКІВ ЕКСПЕРТИЗИ": {"ru": "ЛЕТ ЭКСПЕРТИЗЫ", "de": "JAHRE EXPERTISE"}, "УЧНІВ ТА КЛІЄНТІВ": {"ru": "УЧЕНИКОВ И КЛИЕНТОВ", "de": "SCHÜLER & KUNDEN"}, "ПРАВО · БІЗНЕС · ПСИХОЛОГІЯ": {"ru": "ПРАВО · БИЗНЕС · ПСИХОЛОГИЯ", "de": "RECHT · BUSINESS · PSYCHOLOGIE"}, "в 1": {"ru": "в 1", "de": "in 1"}, "[03] — ІСТОРІЯ УСПІХУ": {"ru": "[03] — ИСТОРИЯ УСПЕХА", "de": "[03] — ERFOLGSGESCHICHTE"}, "[03] — ВИБРАНІ КЕЙСИ": {"ru": "[03] — ИЗБРАННЫЕ КЕЙСЫ", "de": "[03] — AUSGEWÄHLTE FÄLLE"}, "Назад": {"ru": "Назад", "de": "Zurück"}, "Далі": {"ru": "Вперёд", "de": "Weiter"}, "[04] — ЕТАПИ СТАНОВЛЕННЯ": {"ru": "[04] — ЭТАПЫ СТАНОВЛЕНИЯ", "de": "[04] — MEIN WERDEGANG"}, "СИЛА": {"ru": "СИЛА", "de": "KRAFT"}, "ДОСВІДУ.": {"ru": "ОПЫТА.", "de": "DER ERFAHRUNG."}, "[05] — ІНСТРУМЕНТИ ТА ОПОРИ": {"ru": "[05] — ИНСТРУМЕНТЫ И ОПОРЫ", "de": "[05] — WERKZEUGE & STÜTZEN"}, "СИСТЕМА": {"ru": "СИСТЕМА", "de": "SYSTEM"}, "НАВКОЛО": {"ru": "ВОКРУГ", "de": "UM"}, "ВАС.": {"ru": "ВАС.", "de": "SIE."}, "[07] — ДОСЯГНЕННЯ ТА РЕЗУЛЬТАТИ": {"ru": "[07] — ДОСТИЖЕНИЯ И РЕЗУЛЬТАТЫ", "de": "[07] — ERFOLGE & ERGEBNISSE"}, "РОКІВ ДОСВІДУ В БІЗНЕСІ": {"ru": "ЛЕТ ОПЫТА В БИЗНЕСЕ", "de": "JAHRE BUSINESS-ERFAHRUNG"}, "ГОДИН КОУЧИНГУ ТА СТРАТЕГІЙ": {"ru": "ЧАСОВ КОУЧИНГА И СТРАТЕГИЙ", "de": "STUNDEN COACHING & STRATEGIE"}, "ВИПУСКНИЦЬ ТРЕНЕРСЬКИХ ПРОГРАМ": {"ru": "ВЫПУСКНИЦ ТРЕНЕРСКИХ ПРОГРАММ", "de": "ABSOLVENTINNEN DER TRAINERPROGRAMME"}, "СИСТЕМНІСТЬ ТА ПСИХОЛОГІЯ ПАРТНЕРСТВА": {"ru": "СИСТЕМНОСТЬ И ПСИХОЛОГИЯ ПАРТНЁРСТВА", "de": "SYSTEMATIK & PARTNERSCHAFTSPSYCHOLOGIE"}, "ГОРТАЙТЕ ВНИЗ ДЛЯ ПЕРЕХОДУ ↓": {"ru": "ЛИСТАЙТЕ ВНИЗ ДЛЯ ПЕРЕХОДА ↓", "de": "NACH UNTEN SCROLLEN ↓"}, "НА": {"ru": "НА", "de": "IN"}, "ЗВ’ЯЗКУ": {"ru": "СВЯЗИ", "de": "KONTAKT"}, "[08] — КОНТАКТИ": {"ru": "[08] — КОНТАКТЫ", "de": "[08] — KONTAKT"}, "ЗАЛИШИТИ ЗАЯВКУ": {"ru": "ОСТАВИТЬ ЗАЯВКУ", "de": "ANFRAGE SENDEN"}, "Розкажіть коротко, що вас цікавить, і я зв’яжусь з вами.": {"ru": "Расскажите коротко, что вас интересует, и я свяжусь с вами.", "de": "Schreiben Sie kurz, was Sie interessiert, und ich melde mich bei Ihnen."}, "Ваше ім’я": {"ru": "Ваше имя", "de": "Ihr Name"}, "Телефон, Instagram або email": {"ru": "Телефон, Instagram или email", "de": "Telefon, Instagram oder E-Mail"}, "Коротко про ваш запит": {"ru": "Коротко о вашем запросе", "de": "Kurz zu Ihrem Anliegen"}, "Напрям": {"ru": "Направление", "de": "Thema"}, "Консультація": {"ru": "Консультация", "de": "Beratung"}, "Коучинг": {"ru": "Коучинг", "de": "Coaching"}, "Навчання": {"ru": "Обучение", "de": "Training"}, "Інше": {"ru": "Другое", "de": "Sonstiges"}, "Надіслати заявку ↗": {"ru": "Отправить заявку ↗", "de": "Anfrage senden ↗"}, "Надсилаючи заявку, ви погоджуєтесь на обробку контактних даних.": {"ru": "Отправляя заявку, вы соглашаетесь на обработку контактных данных.", "de": "Mit dem Absenden stimmen Sie der Verarbeitung Ihrer Kontaktdaten zu."}, "ДЯКУЮ!": {"ru": "СПАСИБО!", "de": "DANKE!"}, "Заявку отримано. Я зв’яжусь з вами найближчим часом.": {"ru": "Заявка получена. Я свяжусь с вами в ближайшее время.", "de": "Anfrage erhalten. Ich melde mich in Kürze bei Ihnen."}, "Натисніть, щоб скопіювати": {"ru": "Нажмите, чтобы скопировать", "de": "Zum Kopieren klicken"}, "© 2026 VIKTORIA ARABADZHI · НАТИСНІТЬ, ЩОБ СКОПІЮВАТИ": {"ru": "© 2026 VIKTORIA ARABADZHI · НАЖМИТЕ, ЧТОБЫ СКОПИРОВАТЬ", "de": "© 2026 VIKTORIA ARABADZHI · ZUM KOPIEREN KLICKEN"}, "✓ СКОПІЙОВАНО: @VIKTORIA_ARABADZHI_": {"ru": "✓ СКОПИРОВАНО: @VIKTORIA_ARABADZHI_", "de": "✓ KOPIERT: @VIKTORIA_ARABADZHI_"}, "Instagram · Коучинг": {"ru": "Instagram · Коучинг", "de": "Instagram · Coaching"}, "Книга «Між двома світами»": {"ru": "Книга «Между двумя мирами»", "de": "Buch „Zwischen zwei Welten“"}, "НАГОРУ ↑": {"ru": "НАВЕРХ ↑", "de": "NACH OBEN ↑"}, "Нова заявка з сайту": {"ru": "Новая заявка с сайта", "de": "Neue Anfrage von der Website"}, "Ім’я": {"ru": "Имя", "de": "Name"}, "Контакт": {"ru": "Контакт", "de": "Kontakt"}, "Повідомлення": {"ru": "Сообщение", "de": "Nachricht"}, "Заявка з сайту": {"ru": "Заявка с сайта", "de": "Anfrage von der Website"}, "Не вдалося надіслати. Спробуйте ще раз або напишіть в Instagram.": {"ru": "Не удалось отправить. Попробуйте ещё раз или напишите в Instagram.", "de": "Senden fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie auf Instagram."}, "Відкрився лист із вашою заявкою. Залишилось натиснути «Надіслати».": {"ru": "Открылось письмо с вашей заявкой. Осталось нажать «Отправить».", "de": "Die E-Mail mit Ihrer Anfrage wurde geöffnet. Klicken Sie nur noch auf „Senden“."}, "Заявку скопійовано. Вставте її в Direct Instagram, який відкрився, і я відповім вам.": {"ru": "Заявка скопирована. Вставьте её в Direct Instagram, который открылся, и я отвечу вам.", "de": "Die Anfrage wurde kopiert. Fügen Sie sie in den geöffneten Instagram-Direct ein, ich antworte Ihnen."}, "Психологія партнерства": {"ru": "Психология партнёрства", "de": "Partnerschaftspsychologie"}, "Бізнес-відносини, команди та домовленості": {"ru": "Бизнес-отношения, команды и договорённости", "de": "Geschäftsbeziehungen, Teams und Vereinbarungen"}, "Член журі міжнародного чемпіонату": {"ru": "Член жюри международного чемпионата", "de": "Jurymitglied der internationalen Meisterschaft"}, "Засновниця мережі в Україні та Німеччині": {"ru": "Основательница сети в Украине и Германии", "de": "Gründerin des Netzwerks in der Ukraine und Deutschland"}, "Бренд-амбасадор Atica": {"ru": "Бренд-амбассадор Atica", "de": "Markenbotschafterin Atica"}, "Міжнародний тренер та наставник": {"ru": "Международный тренер и наставник", "de": "Internationale Trainerin und Mentorin"}, "Авторка книги «Між двома світами»": {"ru": "Автор книги «Между двумя мирами»", "de": "Autorin des Buches „Zwischen zwei Welten“"}, "Видання двома мовами • Бібліотека в ЧР": {"ru": "Издание на двух языках • Библиотека в Чехии", "de": "Zweisprachige Ausgabe • Bibliothek in Tschechien"}, "Юридична та бізнес-опора": {"ru": "Юридическая и бизнес-опора", "de": "Rechtliche und unternehmerische Stütze"}, "Масштабування студій за стандартами ЄС": {"ru": "Масштабирование студий по стандартам ЕС", "de": "Skalierung von Studios nach EU-Standards"}, "ПІДПРИЄМНИЦТВО": {"ru": "ПРЕДПРИНИМАТЕЛЬСТВО", "de": "UNTERNEHMERTUM"}, "ВІД ІДЕЇ ДО СТУДІЇ": {"ru": "ОТ ИДЕИ ДО СТУДИИ", "de": "VON DER IDEE ZUM STUDIO"}, "Відкрила власну б’юті-школу в Лейпцигу, пройшовши шлях релокації та зміни сфери.": {"ru": "Открыла собственную бьюти-школу в Лейпциге, пройдя путь релокации и смены сферы.", "de": "Eröffnete eine eigene Beauty-Schule in Leipzig – nach Umzug und Branchenwechsel."}, "Релокація": {"ru": "Релокация", "de": "Umzug"}, "Бізнес-процеси": {"ru": "Бизнес-процессы", "de": "Geschäftsprozesse"}, "Ріст": {"ru": "Рост", "de": "Wachstum"}, "Читати історію ↗": {"ru": "Читать историю ↗", "de": "Geschichte lesen ↗"}, "ЕФЕКТИВНІСТЬ": {"ru": "ЭФФЕКТИВНОСТЬ", "de": "EFFIZIENZ"}, "Власна студія в Лейпцигу": {"ru": "Собственная студия в Лейпциге", "de": "Eigenes Studio in Leipzig"}, "БІЗНЕС": {"ru": "БИЗНЕС", "de": "BUSINESS"}, "Авторські курси та школа": {"ru": "Авторские курсы и школа", "de": "Eigene Kurse und Schule"}, "ОСВІТА": {"ru": "ОБРАЗОВАНИЕ", "de": "BILDUNG"}, "Сильна та стабільна команда": {"ru": "Сильная и стабильная команда", "de": "Starkes, stabiles Team"}, "ЛЮДИ": {"ru": "ЛЮДИ", "de": "MENSCHEN"}, "Європейські стандарти сервісу": {"ru": "Европейские стандарты сервиса", "de": "Europäische Servicestandards"}, "ЯКІСТЬ": {"ru": "КАЧЕСТВО", "de": "QUALITÄT"}, "СИСТЕМА ТА МАСШТАБ": {"ru": "СИСТЕМА И МАСШТАБ", "de": "SYSTEM & SKALIERUNG"}, "Побудувала бізнес у Німеччині з нуля до автономної системи без участі власника.": {"ru": "Построила бизнес в Германии с нуля до автономной системы без участия владельца.", "de": "Baute in Deutschland ein Unternehmen von Null zu einem autonomen System ohne Beteiligung der Inhaberin auf."}, "Право в ЄС": {"ru": "Право в ЕС", "de": "EU-Recht"}, "Процеси": {"ru": "Процессы", "de": "Prozesse"}, "Автономність": {"ru": "Автономность", "de": "Autonomie"}, "Детальніше про кейс ↗": {"ru": "Подробнее о кейсе ↗", "de": "Mehr zum Fall ↗"}, "Кейс IU LASHLAB — Instagram": {"ru": "Кейс IU LASHLAB — Instagram", "de": "Fall IU LASHLAB — Instagram"}, "РУЧНЕ КЕРУВАННЯ": {"ru": "РУЧНОЕ УПРАВЛЕНИЕ", "de": "MANUELLE STEUERUNG"}, "АВТОНОМНІСТЬ": {"ru": "АВТОНОМНОСТЬ", "de": "AUTONOMIE"}, "КНИГА • СМИСЛИ": {"ru": "КНИГА • СМЫСЛЫ", "de": "BUCH • SINN"}, "МІЖ ДВОМА СВІТАМИ": {"ru": "МЕЖДУ ДВУМЯ МИРАМИ", "de": "ZWISCHEN ZWEI WELTEN"}, "Книга про шлях, вибір і трансформацію — видана в Україні та надрукована в Чехії.": {"ru": "Книга о пути, выборе и трансформации — издана в Украине и напечатана в Чехии.", "de": "Ein Buch über Weg, Entscheidung und Wandel – in der Ukraine erschienen und in Tschechien gedruckt."}, "Вибір": {"ru": "Выбор", "de": "Wahl"}, "Трансформація": {"ru": "Трансформация", "de": "Wandel"}, "Чехія": {"ru": "Чехия", "de": "Tschechien"}, "Україна": {"ru": "Украина", "de": "Ukraine"}, "Детальніше про книгу ↗": {"ru": "Подробнее о книге ↗", "de": "Mehr zum Buch ↗"}, "«Коли ти між світами — це не кінець, а шлях до сили та себе»": {"ru": "«Когда ты между мирами — это не конец, а путь к силе и к себе»", "de": "„Wenn du zwischen den Welten stehst, ist das kein Ende, sondern der Weg zu Kraft und zu dir selbst“"}, "• вихід із «виживання» • шлях змін • нова опора": {"ru": "• выход из «выживания» • путь перемен • новая опора", "de": "• Ausstieg aus dem „Überleben“ • Weg des Wandels • neue Stütze"}, "АВТОНОМНІ СИСТЕМИ": {"ru": "АВТОНОМНЫЕ СИСТЕМЫ", "de": "AUTONOME SYSTEME"}, "МАСШТАБУВАННЯ ТА КОУЧИНГ": {"ru": "МАСШТАБИРОВАНИЕ И КОУЧИНГ", "de": "SKALIERUNG & COACHING"}, "Бізнес без «гасіння пожеж» та супровід клієнтів": {"ru": "Бизнес без «тушения пожаров» и сопровождение клиентов", "de": "Business ohne „Feuerlöschen“ und Begleitung von Kunden"}, "ЛЕЙПЦИГ, НІМЕЧЧИНА": {"ru": "ЛЕЙПЦИГ, ГЕРМАНИЯ", "de": "LEIPZIG, DEUTSCHLAND"}, "ВЛАСНА СТУДІЯ-ШКОЛА": {"ru": "СОБСТВЕННАЯ СТУДИЯ-ШКОЛА", "de": "EIGENES STUDIO & SCHULE"}, "Запуск справи з нуля та робота з командою": {"ru": "Запуск дела с нуля и работа с командой", "de": "Start von Null und Arbeit mit dem Team"}, "ПЕРШИЙ ФУНДАМЕНТ": {"ru": "ПЕРВЫЙ ФУНДАМЕНТ", "de": "ERSTES FUNDAMENT"}, "ЮРИДИЧНА ОСВІТА ТА ПРАКТИКА": {"ru": "ЮРИДИЧЕСКОЕ ОБРАЗОВАНИЕ И ПРАКТИКА", "de": "JURISTISCHE AUSBILDUNG & PRAXIS"}, "Держоргани та психологія людських рішень": {"ru": "Госорганы и психология человеческих решений", "de": "Behörden und Psychologie menschlicher Entscheidungen"}, "Юриспруденція": {"ru": "Юриспруденция", "de": "Rechtswissenschaft"}, "Право ЄС": {"ru": "Право ЕС", "de": "EU-Recht"}, "Регламенти": {"ru": "Регламенты", "de": "Regelwerke"}, "Бізнес-системи": {"ru": "Бизнес-системы", "de": "Geschäftssysteme"}, "Фінанси": {"ru": "Финансы", "de": "Finanzen"}, "Масштабування": {"ru": "Масштабирование", "de": "Skalierung"}, "Команда": {"ru": "Команда", "de": "Team"}, "Психологія": {"ru": "Психология", "de": "Psychologie"}, "Адаптація": {"ru": "Адаптация", "de": "Anpassung"}, "Опора": {"ru": "Опора", "de": "Rückhalt"}, "Антикриза": {"ru": "Антикризис", "de": "Krisenbewältigung"}, "15+ років у бізнесі": {"ru": "15+ лет в бизнесе", "de": "15+ Jahre im Business"}, "15+ років досвіду": {"ru": "15+ лет опыта", "de": "15+ Jahre Erfahrung"}, "Бізнес-супровід": {"ru": "Бизнес-сопровождение", "de": "Unternehmensbegleitung"}, "Систематизація": {"ru": "Систематизация", "de": "Systematisierung"}, "Фінансова грамотність": {"ru": "Финансовая грамотность", "de": "Finanzkompetenz"}, "Адаптація в ЄС": {"ru": "Адаптация в ЕС", "de": "Integration in der EU"}, "Антикризове управління": {"ru": "Антикризисное управление", "de": "Krisenmanagement"}, "Пакети": {"ru": "Пакеты", "de": "Pakete"}, "[06] — ПАКЕТИ ПОСЛУГ": {"ru": "[06] — ПАКЕТЫ УСЛУГ", "de": "[06] — LEISTUNGSPAKETE"}, "ФОРМАТИ": {"ru": "ФОРМАТЫ", "de": "FORMATE"}, "СПІВПРАЦІ.": {"ru": "СОТРУДНИЧЕСТВА.", "de": "DER ZUSAMMENARBEIT."}, "NAIL-КУРСИ В ЄС": {"ru": "NAIL-КУРСЫ В ЕС", "de": "NAIL-KURSE IN DER EU"}, "Практичні курси для майстрів": {"ru": "Практические курсы для мастеров", "de": "Praxiskurse für Beauty-Profis"}, "ФОРМАТ": {"ru": "ФОРМАТ", "de": "FORMAT"}, "РІВЕНЬ": {"ru": "УРОВЕНЬ", "de": "NIVEAU"}, "ЩО ВСЕРЕДИНІ": {"ru": "ЧТО ВНУТРИ", "de": "DAS ERWARTET SIE"}, "1–3 дні, офлайн у групах / індивідуально": {"ru": "1–3 дня, офлайн в группах / индивидуально", "de": "1–3 Tage, vor Ort in Gruppen / einzeln"}, "від новачків з нуля до майстрів із досвідом": {"ru": "от новичков с нуля до мастеров с опытом", "de": "vom Einsteiger bis zur erfahrenen Meisterin"}, "Базовий курс для новачків з нуля (3 дні)": {"ru": "Базовый курс для новичков с нуля (3 дня)", "de": "Grundkurs für Einsteiger ab Null (3 Tage)"}, "Підвищення: апаратний, комбі, педикюр": {"ru": "Повышение: аппаратный, комби, педикюр", "de": "Aufbau: Maschinenmaniküre, Kombi, Pediküre"}, "Спецкурси: «Salon Version», «Чистий комбі», «Ideal»": {"ru": "Спецкурсы: «Salon Version», «Чистый комби», «Ideal»", "de": "Spezialkurse: „Salon Version“, „Reines Kombi“, „Ideal“"}, "Практика на моделях та видача сертифіката": {"ru": "Практика на моделях и выдача сертификата", "de": "Praxis am Modell und Zertifikat"}, "від 300 €": {"ru": "от 300 €", "de": "ab 300 €"}, "+ 19% ПДВ · доступна розстрочка": {"ru": "+ 19% НДС · доступна рассрочка", "de": "+ 19 % MwSt. · Ratenzahlung möglich"}, "Обрати формат ↗": {"ru": "Выбрать формат ↗", "de": "Format wählen ↗"}, "БІЗНЕС ТА ВИКЛАДАННЯ": {"ru": "БИЗНЕС И ПРЕПОДАВАНИЕ", "de": "BUSINESS & LEHRE"}, "Відкриття студій та тренерство": {"ru": "Открытие студий и тренерство", "de": "Studioeröffnung und Trainertätigkeit"}, "онлайн та офлайн «Бізнес-система»": {"ru": "онлайн и офлайн «Бизнес-система»", "de": "online und vor Ort „Business-System“"}, "для майстрів, тренерів і власників салонів": {"ru": "для мастеров, тренеров и владельцев салонов", "de": "für Meisterinnen, Trainer und Salonbesitzer"}, "Інструкторський курс: запуск власних програм": {"ru": "Инструкторский курс: запуск собственных программ", "de": "Instruktorenkurs: Start eigener Programme"}, "Відкриття студії з нуля та фінансова модель": {"ru": "Открытие студии с нуля и финансовая модель", "de": "Studio von Null eröffnen und Finanzmodell"}, "Регламенти, найм і навчання команди": {"ru": "Регламенты, найм и обучение команды", "de": "Regelwerke, Recruiting und Teamschulung"}, "Автоматизація та корпоративні навчання": {"ru": "Автоматизация и корпоративное обучение", "de": "Automatisierung und Firmenschulungen"}, "За індивідуальним запитом": {"ru": "По индивидуальному запросу", "de": "Auf individuelle Anfrage"}, "БІЗНЕС-КОУЧИНГ": {"ru": "БИЗНЕС-КОУЧИНГ", "de": "BUSINESS-COACHING"}, "Стратегія, система та партнерство": {"ru": "Стратегия, система и партнёрство", "de": "Strategie, System und Partnerschaft"}, "індивідуальний коучинг і консалтинг": {"ru": "индивидуальный коучинг и консалтинг", "de": "Einzelcoaching und Beratung"}, "для підприємців, партнерів і керівників": {"ru": "для предпринимателей, партнёров и руководителей", "de": "für Unternehmer, Partner und Führungskräfte"}, "Психологія відносин у бізнесі та партнерстві": {"ru": "Психология отношений в бизнесе и партнёрстве", "de": "Beziehungspsychologie in Business und Partnerschaft"}, "Вихід із ручного керування в автономну систему": {"ru": "Выход из ручного управления в автономную систему", "de": "Vom manuellen Steuern zum autonomen System"}, "Юридична та фінансова опора бізнесу в ЄС": {"ru": "Юридическая и финансовая опора бизнеса в ЕС", "de": "Rechtliche und finanzielle Stütze für Ihr Business in der EU"}, "Подолання криз, релокації та вигорання": {"ru": "Преодоление кризисов, релокации и выгорания", "de": "Krisen, Umzug und Burnout überwinden"}, "ІНДИВІДУАЛЬНІ КОНСУЛЬТАЦІЇ": {"ru": "ИНДИВИДУАЛЬНЫЕ КОНСУЛЬТАЦИИ", "de": "EINZELBERATUNG"}, "ЗНАЙДІТЬ ЯСНІСТЬ.": {"ru": "НАЙДИТЕ ЯСНОСТЬ.", "de": "FINDEN SIE KLARHEIT."}, "ПРИЙМІТЬ РІШЕННЯ.": {"ru": "ПРИМИТЕ РЕШЕНИЕ.", "de": "TREFFEN SIE EINE ENTSCHEIDUNG."}, "ВИЗНАЧТЕ НАСТУПНИЙ КРОК.": {"ru": "ОПРЕДЕЛИТЕ СЛЕДУЮЩИЙ ШАГ.", "de": "BESTIMMEN SIE IHREN NÄCHSTEN SCHRITT."}, "Індивідуальні консультації для тих, хто хоче розібратися у складній життєвій ситуації, бізнесі, кар’єрі чи стосунках.": {"ru": "Индивидуальные консультации для тех, кто хочет разобраться в сложной жизненной ситуации, бизнесе, карьере или отношениях.", "de": "Einzelberatung für alle, die eine schwierige Lebenssituation, ihr Business, ihre Karriere oder Beziehungen klären möchten."}, "З ЧИМ МОЖНА ЗВЕРНУТИСЯ": {"ru": "С ЧЕМ МОЖНО ОБРАТИТЬСЯ", "de": "WORÜBER WIR SPRECHEN KÖNNEN"}, "Бізнес та підприємництво": {"ru": "Бизнес и предпринимательство", "de": "Business und Unternehmertum"}, "Складнощі в управлінні, професійні кризи, розвиток бізнесу, ухвалення стратегічних рішень.": {"ru": "Сложности в управлении, профессиональные кризисы, развитие бизнеса, принятие стратегических решений.", "de": "Führungsprobleme, berufliche Krisen, Geschäftsentwicklung, strategische Entscheidungen."}, "Кар’єра та самореалізація": {"ru": "Карьера и самореализация", "de": "Karriere und Selbstverwirklichung"}, "Зміна професії, пошук нового напряму, професійна невизначеність, вибір подальшого шляху.": {"ru": "Смена профессии, поиск нового направления, профессиональная неопределённость, выбор дальнейшего пути.", "de": "Berufswechsel, neue Richtung, berufliche Unsicherheit, Wahl des weiteren Wegs."}, "Стосунки": {"ru": "Отношения", "de": "Beziehungen"}, "Складні ситуації, особисті межі, внутрішні суперечності та важливі рішення.": {"ru": "Сложные ситуации, личные границы, внутренние противоречия и важные решения.", "de": "Schwierige Situationen, persönliche Grenzen, innere Widersprüche und wichtige Entscheidungen."}, "Життєві зміни та переїзд": {"ru": "Жизненные перемены и переезд", "de": "Lebensveränderungen und Umzug"}, "Адаптація до нового середовища, втрата звичних орієнтирів, пошук внутрішньої опори.": {"ru": "Адаптация к новой среде, потеря привычных ориентиров, поиск внутренней опоры.", "de": "Anpassung an ein neues Umfeld, Verlust vertrauter Orientierung, Suche nach innerem Halt."}, "ЩО ВИ ОТРИМАЄТЕ": {"ru": "ЧТО ВЫ ПОЛУЧИТЕ", "de": "DAS ERWARTET SIE"}, "Розуміння своєї ситуації та її причин.": {"ru": "Понимание своей ситуации и её причин.", "de": "Ein Verständnis Ihrer Situation und ihrer Ursachen."}, "Можливість подивитися на проблему під іншим кутом.": {"ru": "Возможность посмотреть на проблему под другим углом.", "de": "Die Chance, das Problem aus einem anderen Blickwinkel zu sehen."}, "Виявлення внутрішніх перешкод і суперечностей.": {"ru": "Выявление внутренних препятствий и противоречий.", "de": "Erkennen innerer Hindernisse und Widersprüche."}, "Розуміння можливих варіантів рішення.": {"ru": "Понимание возможных вариантов решения.", "de": "Ein Überblick über mögliche Lösungswege."}, "Визначення наступного кроку.": {"ru": "Определение следующего шага.", "de": "Festlegung des nächsten Schritts."}, "ФОРМАТ КОНСУЛЬТАЦІЙ": {"ru": "ФОРМАТ КОНСУЛЬТАЦИЙ", "de": "BERATUNGSFORMAT"}, "60 хв": {"ru": "60 мин", "de": "60 Min."}, "90 хв": {"ru": "90 мин", "de": "90 Min."}, "Коротка консультація": {"ru": "Краткая консультация", "de": "Kurzberatung"}, "Розширена консультація": {"ru": "Расширенная консультация", "de": "Erweiterte Beratung"}, "Онлайн або очно в Лейпцигу. Вартість попередня, потребує узгодження зі спеціалістом.": {"ru": "Онлайн или очно в Лейпциге. Стоимость предварительная, требует согласования со специалистом.", "de": "Online oder persönlich in Leipzig. Der Preis ist vorläufig und wird individuell abgestimmt."}, "Записатися на консультацію ↗": {"ru": "Записаться на консультацию ↗", "de": "Beratung buchen ↗"}, "[02] — Освіта": {"ru": "[02] — Образование", "de": "[02] — Ausbildung"}, "Профільна освіта · Магістр": {"ru": "Профильное образование · Магистр", "de": "Fachausbildung · Master"}, "Магістр психології": {"ru": "Магистр психологии", "de": "Master der Psychologie"}, "Запорізький національний університет (ЗНУ)": {"ru": "Запорожский национальный университет (ЗНУ)", "de": "Nationale Universität Saporischschja (ZNU)"}, "Соціологія та психологія": {"ru": "Социология и психология", "de": "Soziologie und Psychologie"}, "Ступінь психології": {"ru": "Степень психологии", "de": "Abschluss in Psychologie"}, "Основи коучингу": {"ru": "Основы коучинга", "de": "Grundlagen des Coachings"}, "Юридична освіта · Спеціаліст": {"ru": "Юридическое образование · Специалист", "de": "Juristische Ausbildung · Spezialist"}, "Спеціаліст · юрист": {"ru": "Специалист · юрист", "de": "Spezialist · Jurist"}, "Університет сучасних знань, Київ": {"ru": "Университет современных знаний, Киев", "de": "Universität für moderne Kenntnisse, Kyjiw"}, "Правознавство": {"ru": "Правоведение", "de": "Rechtswissenschaft"}, "Спеціаліст": {"ru": "Специалист", "de": "Spezialist"}, "Юрист": {"ru": "Юрист", "de": "Jurist"}, "Базова освіта · Бакалавр": {"ru": "Базовое образование · Бакалавр", "de": "Grundausbildung · Bachelor"}, "Бакалавр": {"ru": "Бакалавр", "de": "Bachelor"}, "Донецький національний університет імені Василя Стуса": {"ru": "Донецкий национальный университет имени Василия Стуса", "de": "Nationale Wassyl-Stus-Universität Donezk"}, "Організація перевезень та митна справа": {"ru": "Организация перевозок и таможенное дело", "de": "Transportorganisation und Zollwesen"}, "Митна справа": {"ru": "Таможенное дело", "de": "Zollwesen"}, "Магістр": {"ru": "Магистр", "de": "Master"}, "БІЗНЕС-СУПРОВІД": {"ru": "БИЗНЕС-СОПРОВОЖДЕНИЕ", "de": "BUSINESS-BEGLEITUNG"}, "індивідуальний бізнес-супровід": {"ru": "индивидуальное бизнес-сопровождение", "de": "Individuelle Business-Begleitung"}};
+const I18N_ABOUT = {"ru": "От госслужбы и права — к собственному <b data-hl>бизнесу</b> в Германии и написанию книги. Как <b data-hl>коуч,</b> помогаю смело менять <b data-hl>вектор,</b> преодолевать страхи и выстраивать системное развитие в жизни и деле.", "de": "Vom Staatsdienst und Recht — zum eigenen <b data-hl>Business</b> in Deutschland und zum Schreiben eines Buches. Als <b data-hl>Coach</b> helfe ich, mutig den <b data-hl>Kurs</b> zu ändern, Ängste zu überwinden und eine systematische Entwicklung in Leben und Beruf aufzubauen."};
+const LANG = (()=>{ try { const l = localStorage.getItem('lang'); return ['uk','ru','de'].includes(l) ? l : 'uk'; } catch(e){ return 'uk'; } })();
+const T = s => (LANG !== 'uk' && typeof s === 'string' && I18N[s.trim()] && I18N[s.trim()][LANG]) ? s.replace(s.trim(), I18N[s.trim()][LANG]) : s;
+const TR = o => typeof o === 'string' ? T(o) : Array.isArray(o) ? o.map(TR) : (o && typeof o === 'object') ? Object.fromEntries(Object.entries(o).map(([k,v]) => [k, TR(v)])) : o;
+function setLang(l){ try { localStorage.setItem('lang', l); } catch(e){} location.reload(); }
+(function(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l === LANG));
+  if (LANG === 'uk') return;
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), nodes = [];
+  while (w.nextNode()) { const n = w.currentNode; if (!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName)) nodes.push(n); }
+  nodes.forEach(n => { n.nodeValue = T(n.nodeValue); });
+  document.querySelectorAll('[placeholder],[aria-label],[title],input[type=radio]').forEach(el => {
+    ['placeholder','aria-label','title'].forEach(a => { if (el.hasAttribute(a)) el.setAttribute(a, T(el.getAttribute(a))); });
+    if (el.type === 'radio') el.value = T(el.value);
+  });
+  document.querySelectorAll('[data-tail]').forEach(el => { el.dataset.tail = ' ' + T(el.dataset.tail.trim()); });
+  const at = document.getElementById('about-text'); if (at && I18N_ABOUT[LANG]) at.innerHTML = I18N_ABOUT[LANG];
+})();
+</script>
+<script>
+/* DE: юридичні документи внизу сторінки (AGB, Impressum, Datenschutz, Widerrufsrecht).
+   TODO: вставити тексти документів у de-agb.html, de-impressum.html, de-datenschutz.html, de-widerrufsrecht.html */
+if (LANG === 'de') {
+  { const cn = document.querySelector('.cf-note a'); if (cn && LANG === 'de') cn.href = 'de-datenschutz.html'; }
+  const lg = document.querySelector('.legal');
+  if (lg) lg.innerHTML = '<a href="de-agb.html">AGB</a> · <a href="de-impressum.html">Impressum</a> · <a href="de-datenschutz.html">Datenschutz</a> · <a href="de-widerrufsrecht.html">Widerrufsrecht</a>';
+  const fm = document.getElementById('ct-form');
+  if (fm) {
+    const ql = document.createElement('nav'); ql.className = 'ct-ql'; ql.setAttribute('aria-label', 'Quick links');
+    ql.innerHTML = '<span class="ct-ql-h mono">Quick links</span><div class="ct-ql-l"><a href="de-agb.html">AGB</a><a href="de-impressum.html">Impressum</a><a href="de-datenschutz.html">Datenschutz</a><a href="de-widerrufsrecht.html">Widerrufsrecht</a><a href="mailto:nagelmanufaktur-shop@proton.me">Kontakt</a></div>';
+    fm.appendChild(ql);
+  }
+}
+</script>
+<script>
+/* мобільний Hero: слово VIKTORIA на всю ширину, портрет — найбільший із можливих, але без наїзду на колонку тексту зліва */
+(function () {
+  const mq = matchMedia('(max-width:820px)');
+  const hero = document.getElementById('hero'), stage = document.getElementById('stageA');
+  const giant = document.getElementById('giant'), left = document.querySelector('.hero-left'), h1 = left && left.querySelector('.h1');
+  if (!hero || !giant || !left || !h1) return;
+  function fit() {
+    if (!mq.matches) { ['--fig-h', '--giant-fs', '--giant-top'].forEach(k => hero.style.removeProperty(k)); return; }
+    const W = innerWidth, H = (stage && stage.clientHeight) || innerHeight;
+    giant.style.fontSize = '100px';
+    const gw = giant.getBoundingClientRect().width || 1;
+    const fs = 100 * W * 0.97 / gw;
+    giant.style.fontSize = '';
+    const hb = left.offsetTop + h1.offsetTop + h1.offsetHeight;          // низ заголовка
+    const byText = (W - 140) / 0.78 / 0.6657;                              // щоб волосся не заходило на колонку тексту
+    const figH = Math.max(H * 0.34, Math.min(byText, H - hb - 12, W * 1.47));
+    const figTop = H - figH;
+    hero.style.setProperty('--giant-fs', fs.toFixed(1) + 'px');
+    hero.style.setProperty('--giant-top', (figTop + figH * 0.40).toFixed(0) + 'px');
+    hero.style.setProperty('--fig-h', figH.toFixed(0) + 'px');
+  }
+  fit();
+  addEventListener('resize', fit); addEventListener('orientationchange', fit); addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(left);
+  if (mq.addEventListener) mq.addEventListener('change', fit);
+})();
+</script>
+<script>
+/* мобільний «Про мене»: підбираємо розмір тексту так, щоб він завжди закінчувався вище плечей і не заїжджав на картки */
+(function () {
+  const mq = matchMedia('(max-width:820px)');
+  const copy = document.querySelector('.about-copy'), t = document.querySelector('.about-text'), img = document.getElementById('about-img');
+  if (!copy || !t || !img) return;
+  let busy = false;
+  function fit() {
+    if (busy) return; busy = true;
+    if (!mq.matches) { t.style.fontSize = ''; t.classList.remove('nofloat'); busy = false; return; }
+    const W = innerWidth;
+    const limit = img.offsetTop - 4;                    // текст на всю ширину — закінчується над головою
+    const over = () => copy.offsetTop + t.offsetHeight > limit;
+    t.classList.add('nofloat');
+    let fs = Math.min(22, W * 0.055); t.style.fontSize = fs + 'px';
+    while (over() && fs > 11) { fs -= 0.5; t.style.fontSize = fs + 'px'; }
+    busy = false;
+  }
+  fit();
+  addEventListener('resize', fit); addEventListener('orientationchange', fit); addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (window.ResizeObserver) new ResizeObserver(() => requestAnimationFrame(fit)).observe(copy);
+  if (mq.addEventListener) mq.addEventListener('change', fit);
+})();
+</script>
+<script>
+/* мобільна «Історія успіху»: фото стоїть на верхньому краї найвищої картки, а блок зліва — під лічильником */
+(function () {
+  const mq = matchMedia('(max-width:820px)');
+  const work = document.getElementById('work'), head = document.querySelector('.wk-head');
+  if (!work || !head) return;
+  function fit() {
+    if (!mq.matches) { ['--wk-bottom', '--wk-fig', '--wk-mock-top'].forEach(k => work.style.removeProperty(k)); return; }
+    const W = innerWidth, H = work.clientHeight || innerHeight;
+    const cards = [...work.querySelectorAll('.wk-card')];
+    if (!cards.length) return;
+    const ch = Math.max.apply(null, cards.map(c => c.offsetHeight));
+    const bottom = ch + H * 0.03 - 16;                          // трохи заходить під картку — ефект шарів
+    const headB = head.offsetTop + head.offsetHeight;
+    const figH = Math.max(H * 0.2, Math.min(H - bottom - headB - 8, W * 0.58 / 0.667));
+    work.style.setProperty('--wk-bottom', bottom.toFixed(0) + 'px');
+    work.style.setProperty('--wk-fig', figH.toFixed(0) + 'px');
+    work.style.setProperty('--wk-mock-top', (headB + 14).toFixed(0) + 'px');
+  }
+  fit();
+  addEventListener('resize', fit); addEventListener('orientationchange', fit); addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (mq.addEventListener) mq.addEventListener('change', fit);
+  setTimeout(fit, 400); setTimeout(fit, 1500);
+})();
+</script>
+<script>
+/* мобільний «Шлях»: підбираємо розмір року, висоту дівчини й крок таймлайну під екран */
+(function () {
+  const mq = matchMedia('(max-width:820px)');
+  const sec = document.getElementById('journey'), copy = document.querySelector('.jr-copy'), tl = document.getElementById('jr-tl'), yr = document.getElementById('jr-year');
+  if (!sec || !copy || !tl || !yr) return;
+  const VARS = ['--jr-h-top','--jr-year-fs','--jr-year-top','--jr-fig','--jr-tl-top','--jr-step','--jr-line'];
+  function fit() {
+    if (!mq.matches) { VARS.forEach(k => sec.style.removeProperty(k)); return; }
+    const W = innerWidth, H = sec.clientHeight || innerHeight;
+    const ents = [...tl.querySelectorAll('.jr-ent')]; if (!ents.length) return;
+    const h = copy.querySelector('.jr-h');
+    const tagB = copy.offsetTop + copy.offsetHeight;                 // низ тега
+    const step = Math.max.apply(null, ents.map(e => e.offsetHeight)) + 14;
+    const tlH = step * 2 + ents[2].offsetHeight;
+    // зверху: тег → великий рік → заголовок
+    yr.style.fontSize = '100px'; const yw = yr.getBoundingClientRect().width || 1; yr.style.fontSize = '';
+    const hh0 = h.offsetHeight;
+    const fsFit = H - 14 - tlH - 12 - hh0 - tagB - 2;                // щоб таймлайн повністю влізав в екран
+    const fs = Math.max(W * 0.2, Math.min(100 * (W * 0.92) / yw, H * 0.29 / 1.1, fsFit)), yh = fs * 1.1;
+    const hTop = tagB + 2;                                           // заголовок зверху, під тегом
+    const yTop = hTop + hh0 - fs * 0.06;                             // рік — під заголовком
+    const yBottom = yTop + yh;
+    // знизу: таймлайн справа, дівчина зліва (злегка заходить на рік)
+    const tlTop = Math.max(yBottom - fs * 0.1 + 8, H - tlH - H * 0.035);
+    const figH = Math.max(H * 0.2, Math.min(W * 0.62 / 0.667, H - (yBottom - fs * 0.22)));
+    sec.style.setProperty('--jr-h-top', (hTop - copy.offsetTop).toFixed(0) + 'px');
+    sec.style.setProperty('--jr-year-fs', fs.toFixed(1) + 'px');
+    sec.style.setProperty('--jr-year-top', yTop.toFixed(0) + 'px');
+    sec.style.setProperty('--jr-fig', figH.toFixed(0) + 'px');
+    sec.style.setProperty('--jr-tl-top', tlTop.toFixed(0) + 'px');
+    sec.style.setProperty('--jr-step', step.toFixed(0) + 'px');
+    sec.style.setProperty('--jr-line', (step * 2 + 18).toFixed(0) + 'px');
+  }
+  fit();
+  addEventListener('resize', fit); addEventListener('orientationchange', fit); addEventListener('load', fit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  if (mq.addEventListener) mq.addEventListener('change', fit);
+  setTimeout(fit, 400); setTimeout(fit, 1500);
+})();
+</script>
+<script>
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const ease  = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
+
+  /* ================= build: giant hero letters ================= */
+  const giant = document.getElementById('giant');
+  'VIKTORIA'.split('').forEach((c, i) => {
+    const s = document.createElement('span'); s.className = 'ch';
+    s.innerHTML = `<i style="--i:${i}">${c}</i>`;
+    giant.appendChild(s);
+  });
+
+  /* ================= build: about words ================= */
+  const aboutText = document.getElementById('about-text');
+  const words = [];
+  (function splitWords() {
+    const out = document.createDocumentFragment();
+    aboutText.childNodes.forEach(node => {
+      const hl = node.nodeType === 1 && node.hasAttribute('data-hl');
+      node.textContent.split(/\s+/).filter(Boolean).forEach(t => {
+        const s = document.createElement('span');
+        s.className = 'w' + (hl ? ' hl' : '');
+        s.textContent = t;
+        out.appendChild(s); const sp = document.createTextNode(' '); out.appendChild(sp); s._sp = sp;
+        words.push(s);
+      });
+    });
+    if (LANG !== 'de' && words.length > 6) {                 // «розвиток у житті й справі.» — одним рядком
+      const nb = document.createElement('span'); nb.style.whiteSpace = 'nowrap';
+      out.insertBefore(nb, words[words.length - 5]);
+      words.slice(-5).forEach(w => { nb.appendChild(w); if (w._sp.parentNode === out) nb.appendChild(w._sp); });
+    }
+    aboutText.innerHTML = ''; aboutText.appendChild(out);
+  })();
+
+  /* ================= build: 3D certificates ring ================= */
+  const certs = TR([
+    { title: "Психологія партнерства", org: "Бізнес-відносини, команди та домовленості", red: true },
+    { title: "ABC Beauty Championship", org: "Член журі міжнародного чемпіонату", red: false },
+    { title: "Nagel Manufaktur", org: "Засновниця мережі в Україні та Німеччині", red: true },
+    { title: "Бренд-амбасадор Atica", org: "Міжнародний тренер та наставник", red: false },
+    { title: "Авторка книги «Між двома світами»", org: "Видання двома мовами • Бібліотека в ЧР", red: true },
+    { title: "Юридична та бізнес-опора", org: "Масштабування студій за стандартами ЄС", red: false }
+  ]);
+  const ring = document.getElementById('carousel-ring');
+  const radius = 260, step = 360 / certs.length;
+  certs.forEach((cert, i) => {
+    const card = document.createElement('div');
+    card.className = 'cert-card ' + (cert.red ? 'r1' : 'w1');
+    card.style.transform = `rotateY(${i * step}deg) translateZ(${radius}px)`;
+    card.innerHTML = `
+      <div class="c-top"><span class="c-num">0${i + 1}</span><span class="c-check">✓</span></div>
+      <div><div class="c-title">${cert.title}</div><div class="c-org">${cert.org}</div></div>`;
+    ring.appendChild(card);
+  });
+
+  let angle = 0, isDragging = false, dragX = 0;
+  const scene = document.getElementById('carousel-scene');
+  scene.addEventListener('mousedown', e => { isDragging = true; dragX = e.clientX; });
+  addEventListener('mouseup', () => isDragging = false);
+  addEventListener('mousemove', e => {
+    if (!isDragging) return;
+    angle += (e.clientX - dragX) * 0.4; dragX = e.clientX;
+  });
+
+  /* ================= build: work projects ================= */
+  // TODO: у кожного кейса додати поле url:'https://…' (зараз кнопки «Читати історію» / «Детальніше…» ведуть на #)
+  const projects = TR([
+    { no:'01', head:'[03] — ІСТОРІЯ УСПІХУ', cat:'ПІДПРИЄМНИЦТВО', title:'ВІД ІДЕЇ ДО СТУДІЇ', cyr:true,
+      desc:'Відкрила власну б’юті-школу в Лейпцигу, пройшовши шлях релокації та зміни сфери.',
+      stack:['Релокація','Бізнес-процеси','Команда','Ріст'], link:'Читати історію ↗', mock:'gauge',
+      gauge:{ val:100, suf:'%', lab:'ЕФЕКТИВНІСТЬ', rows:[['Власна студія в Лейпцигу','БІЗНЕС'],['Авторські курси та школа','ОСВІТА'],['Сильна та стабільна команда','ЛЮДИ'],['Європейські стандарти сервісу','ЯКІСТЬ']] } },
+    { no:'02', cat:'СИСТЕМА ТА МАСШТАБ', title:'@IU_LASHLAB', head:'[03] — ВИБРАНІ КЕЙСИ',
+      desc:'Побудувала бізнес у Німеччині з нуля до автономної системи без участі власника.',
+      stack:['Право в ЄС','Процеси','Команда','Автономність'], link:'Детальніше про кейс ↗', mock:'photo', photo:'CASE_IU', photoAlt:'Кейс IU LASHLAB — Instagram',
+      heat:['РУЧНЕ КЕРУВАННЯ','АВТОНОМНІСТЬ'] },
+    { no:'03', cat:'КНИГА • СМИСЛИ', title:'МІЖ ДВОМА СВІТАМИ', cyr:true, head:'[03] — ВИБРАНІ КЕЙСИ',
+      desc:'Книга про шлях, вибір і трансформацію — видана в Україні та надрукована в Чехії.',
+      stack:['Вибір','Трансформація','Чехія','Україна'], link:'Детальніше про книгу ↗', mock:'photo', photo:'CASE_BOOK', short:true, photoAlt:'Книга «Між двома світами»',
+      closet:{ q:'«Коли ти між світами — це не кінець, а шлях до сили та себе»', chip:'• вихід із «виживання» • шлях змін • нова опора' } }
+  ]);
+
+  function mockHTML(kind, pj) {
+    if (kind === 'gauge') {
+      const rows = pj.gauge.rows;
+      return `<div class="mk">
+        <svg class="g-svg" viewBox="0 0 120 66">
+          <path d="M10 60A50 50 0 0 1 110 60" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="9" stroke-linecap="round" pathLength="100"/>
+          <path class="g-arc" d="M10 60A50 50 0 0 1 110 60" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/>
+        </svg>
+        <div class="g-num">0</div><div class="g-lab mono">${pj.gauge.lab}</div>
+        <ul class="rows">${rows.map(r => `<li><span>${r[0]}</span><b class="mono">${r[1]}</b></li>`).join('')}</ul>
+      </div>`;
+    }
+    if (kind === 'photo') {
+      return `<div class="mk mk-photo"><img src="${window[pj.photo]}" alt="${pj.photoAlt || ''}" ${pj.photo==='CASE_IU' ? 'width="726" height="1280"' : 'width="272" height="340"'} loading="lazy" decoding="async"></div>`;
+    }
+    if (kind === 'heat') {
+      let cells = '';
+      for (let i = 0; i < 70; i++) {
+        const x = Math.sin(i * 12.9898 + 4.1) * 43758.5453;
+        const o = 0.16 + 0.84 * (x - Math.floor(x));
+        cells += `<i data-o="${o.toFixed(2)}"></i>`;
+      }
+      return `<div class="mk"><div class="hm">${cells}</div>
+        <div class="hm-bar mono"><span>${pj.heat[0]}</span><span class="t"><b></b></span><span>${pj.heat[1]}</span></div></div>`;
+    }
+    return `<div class="mk">
+      <div class="sc-bubble mono">${pj.closet.q}</div>
+      <div class="sc-tiles"><i class="t1"></i><i class="t2"></i><i class="t3"></i></div>
+      <div class="sc-chip mono">${pj.closet.chip}</div>
+    </div>`;
+  }
+
+  document.getElementById('wk-img').src = window.PHOTO_WK;
+  document.querySelector('.about-photo').src = window.PHOTO2;
+  const wkRoot = document.getElementById('wk-items'); const wkTag = document.getElementById('wk-tag');
+  const cnStack = document.getElementById('cn-stack');
+  const wk = projects.map(pj => {
+    const item = document.createElement('div');
+    item.className = 'wk-item';
+    item.innerHTML = `
+      <div class="wk-card">
+        <div class="wk-top mono"><span>${pj.no}</span><span>${pj.cat}</span></div>
+        <div class="wk-title${pj.cyr ? ' cyr' : ''}">${pj.title}</div>
+        <p class="wk-desc">${pj.desc}</p>
+        <div class="wk-stack">${pj.stack.map(s => `<span>${s}</span>`).join('')}</div>
+        <a class="wk-link" href="${pj.url || '#'}">${pj.link || 'Детальніше ↗'}</a>
+      </div>
+      <div class="wk-mock${pj.mock === 'photo' ? ' photo' : ''}${pj.short ? ' short' : ''}">${mockHTML(pj.mock, pj)}</div>`;
+    wkRoot.appendChild(item);
+    const num = document.createElement('span');
+    num.textContent = pj.no;
+    cnStack.appendChild(num);
+    return {
+      card: item.querySelector('.wk-card'),
+      mock: item.querySelector('.wk-mock'),
+      arc: item.querySelector('.g-arc'), gv: pj.gauge ? pj.gauge.val : 82, gs: pj.gauge ? pj.gauge.suf : '',
+      gnum: item.querySelector('.g-num'),
+      cells: [...item.querySelectorAll('.hm i')],
+      num
+    };
+  });
+
+  /* ================= build: journey (год-рулетка + таймлайн) ================= */
+  const jrYearEl = document.getElementById('jr-year');
+  const yStacks = [2, 0, 2, 1].map(d => {
+    const box = document.createElement('span'); box.className = 'yd';
+    const st = document.createElement('div');
+    st.innerHTML = [0,1,2,3,4,5,6,7,8,9].map(n => `<span>${n}</span>`).join('');
+    box.appendChild(st); jrYearEl.appendChild(box);
+    st.style.transform = `translateY(${-d * 1.1}em)`;
+    return st;
+  });
+  const jrData = TR([
+    { when:'АВТОНОМНІ СИСТЕМИ',   title:'МАСШТАБУВАННЯ ТА КОУЧИНГ',     sub:'Бізнес без «гасіння пожеж» та супровід клієнтів' },
+    { when:'ЛЕЙПЦИГ, НІМЕЧЧИНА',  title:'ВЛАСНА СТУДІЯ-ШКОЛА',          sub:'Запуск справи з нуля та робота з командою' },
+    { when:'ПЕРШИЙ ФУНДАМЕНТ',    title:'ЮРИДИЧНА ОСВІТА ТА ПРАКТИКА',  sub:'Держоргани та психологія людських рішень' }
+  ]);
+  const jrTl = document.getElementById('jr-tl');
+  const jrEnts = jrData.map((e, i) => {
+    const el = document.createElement('div');
+    el.className = 'jr-ent';
+    el.style.top = `${i * 15}vh`;
+    el.innerHTML = `<div class="jr-when">${e.when}</div><div class="jr-title cyr">${e.title}</div><div class="jr-sub">${e.sub}</div>`;
+    jrTl.appendChild(el);
+    return el;
+  });
+
+  /* ================= refs ================= */
+  const $ = id => document.getElementById(id);
+  const wrapA = $('wrapA'), wrapB = $('wrapB'), stageA = $('stageA');
+  const about = $('about'), edge = $('edge'), edgeLine = $('edge-line'), edgeLine2 = $('edge-line2');
+  const work = $('work'), wkPhoto = $('wk-photo'), cnFill = $('cn-fill');
+  const journey = $('journey'), edgeLine3 = $('edge-line3'), jrPhoto = $('jr-photo'), jrTag = $('jr-tag'), jrLine = $('jr-line');
+  const jrHead = [...document.querySelectorAll('.jr-h .ln > span')];
+  const toolkit = $('toolkit'), edgeLine4 = $('edge-line4'), tkPhoto = $('tk-photo'), tkTag = $('tk-tag'), tkOrbit = $('tk-orbit'), tkTrack = $('tk-track');
+  const tkHead = [...document.querySelectorAll('.tk-h .ln > span')];
+  const TOOLS = TR(['Юриспруденція','Право ЄС','Регламенти','Бізнес-системи','Фінанси','Масштабування','Команда','Психологія','Адаптація','Опора','Антикриза','15+ років у бізнесі']);
+  const chips = TOOLS.map((t, i) => {
+    const el = document.createElement('div'); el.className = 'chip'; el.textContent = t; tkOrbit.appendChild(el);
+    return { el, ph: (i / TOOLS.length) * Math.PI * 2, sp: 0.16 + (i % 3) * 0.04, ry: 0.78 + (i % 4) * 0.12, rr: 0.88 + (i % 5) * 0.07 };
+  });
+  const bandWords = TR(['15+ років досвіду','Бізнес-супровід','Психологія','Юриспруденція','Систематизація','Фінансова грамотність','Адаптація в ЄС','Антикризове управління','Коучинг']);
+  tkTrack.innerHTML = [0,1].map(() => bandWords.map(w => `<span>${w}</span>`).join('')).join('');
+  const fxLeft = $('fx-left'), fxRight = $('fx-right'), aboutImg = $('about-img');
+  const portraitPar = document.querySelector('.par-portrait'), winkImg = document.querySelector('.portrait-wink'); let winkDone = false;
+  // раздел «Про мене»: руки мягко меняют положение каждые ~3 сек, пока блок на экране
+  
+  const aboutTag = $('about-tag'), stats = $('stats'), hint = $('hint');
+  const aboutCopy = document.querySelector('.about-copy'), eduTag = $('edu-tag'), eduCards = [...document.querySelectorAll('.edu-card')];
+  { const hero = document.querySelector('.portrait-cut'), tp = document.querySelector('.tp-img'); if (tp) tp.src = window.PHOTO_CT; const jr = document.querySelector('.jr-img'); if (jr) jr.src = window.PHOTO_JR; document.querySelectorAll('img.hero-copy').forEach(im => { if (hero) im.src = hero.src; }); const tk = document.querySelector('.tk-img'); if (tk) tk.src = window.PHOTO_TK; }
+  const contact = $('contact'), contactFg = $('contact-fg'), tportrait = $('tportrait');
+  const nav = $('nav'), nAbout = $('n-about'), nWork = $('n-work'), nJourney = $('n-journey'), nToolkit = $('n-toolkit'), nAwards = $('n-awards'), nContact = $('n-contact'), nPackages = $('n-packages'), pkSec = $('packages');
+
+  const range = w => Math.max(1, w.offsetHeight - innerHeight);
+  const topOf = w => w.getBoundingClientRect().top + scrollY;
+  const progOf = w => clamp((scrollY - topOf(w)) / range(w));
+
+  // tA / cA — смещение скролла внутри блоков 1–3 в пикселях; tB / cB — прогресс блоков 5–6 (0..1)
+  let tA = 0, tB = 0, cA = 0, cB = 0;
+  const readScroll = () => { tA = clamp(scrollY - topOf(wrapA), 0, range(wrapA)); tB = progOf(wrapB); };
+  addEventListener('scroll', readScroll, { passive: true });
+  addEventListener('resize', readScroll);
+  readScroll();
+
+  function scrollToY(y) { scrollTo({ top: y, behavior: 'smooth' }); }
+  let wkPosNow = 0;
+  function wkGo(d) { const k = Math.max(0, Math.min(2, Math.round(wkPosNow) + d)); goA(3.6 + 1.3 * k); }
+  function goA(vh) { scrollToY(topOf(wrapA) + (vh > 2.4 ? vh + 1 : vh) * innerHeight); }  // +1 экран — пауза «Освіта»
+  function goWrap(which, p) {
+    const w = which === 'A' ? wrapA : wrapB;
+    if (p === 'c') p = matchMedia('(max-width:820px)').matches ? 0.45 : 1;  // на телефоні «контакти» = перша сторінка (до форми)
+    scrollToY(topOf(w) + p * range(w));
+  }
+
+  /* ================= counters ================= */
+  const nums = [...document.querySelectorAll('.num')];
+  let statsShown = false;
+  function runCounters() {
+    nums.forEach(el => {
+      const to = parseFloat(el.dataset.to), dec = +el.dataset.dec;
+      const pre = el.dataset.pre, suf = el.dataset.suf, tail = el.dataset.tail || '';
+      const t0 = performance.now(), dur = 1300;
+      const draw = v => { el.innerHTML = (pre ? `<em>${pre}</em>` : '') + v.toFixed(dec) + (suf ? `<em>${suf}</em>` : '') + (tail ? `<span class="tl">${tail.replace(/\d+/g, '<span class="tn">$&</span>')}</span>` : ''); };
+      (function tick(now) {
+        const k = clamp((now - t0) / dur);
+        draw(to * (1 - Math.pow(1 - k, 3)));
+        if (k < 1 && statsShown) requestAnimationFrame(tick); else draw(statsShown ? to : 0);
+      })(t0);
+    });
+  }
+
+  /* ================= render: blocks 1–2 ================= */
+  let wA = 0, wW = 0, wJ = 0, wT = 0;
+  function renderA(sr) {
+    const H = innerHeight;
+    // пауза в 1 экран на 2.4H: блок «Про мене» стоит, текст и цифры уходят, приходит «Освіта»
+    const s = sr <= 2.4 * H ? sr : (sr <= 3.4 * H ? 2.4 * H : sr - H);
+    const e = clamp((sr - 2.4 * H) / H);
+    const p = clamp(s / (2.4 * H));                         // hero → about
+    const w = wA = ease(clamp((p - 0.15) / 0.4));
+    const topX = -35 + w * 165, botX = topX - 30;
+    about.style.clipPath = `polygon(0 0, ${topX}% 0, ${botX}% 100%, 0 100%)`;
+    edgeLine.setAttribute('x1', topX); edgeLine.setAttribute('y1', 0);
+    edgeLine.setAttribute('x2', botX); edgeLine.setAttribute('y2', 100);
+
+    // about → work (вторая диагональная шторка)
+    const w2 = wW = ease(clamp((s - 2.5 * H) / (1.0 * H)));
+    const topX2 = -35 + w2 * 165, botX2 = topX2 - 30;
+    work.style.clipPath = `polygon(0 0, ${topX2}% 0, ${botX2}% 100%, 0 100%)`;
+    edgeLine2.setAttribute('x1', topX2); edgeLine2.setAttribute('y1', 0);
+    edgeLine2.setAttribute('x2', botX2); edgeLine2.setAttribute('y2', 100);
+
+    // work → journey (третья диагональная шторка)
+    const w3 = wJ = ease(clamp((s - 6.5 * H) / (1.0 * H)));
+    const topX3 = -35 + w3 * 165, botX3 = topX3 - 30;
+    journey.style.clipPath = `polygon(0 0, ${topX3}% 0, ${botX3}% 100%, 0 100%)`;
+    edgeLine3.setAttribute('x1', topX3); edgeLine3.setAttribute('y1', 0);
+    edgeLine3.setAttribute('x2', botX3); edgeLine3.setAttribute('y2', 100);
+
+    // journey → toolkit (четвёртая диагональная шторка)
+    const w4 = wT = ease(clamp((s - 10.7 * H) / (1.0 * H)));
+    const topX4 = -35 + w4 * 165, botX4 = topX4 - 30;
+    toolkit.style.clipPath = `polygon(0 0, ${topX4}% 0, ${botX4}% 100%, 0 100%)`;
+    edgeLine4.setAttribute('x1', topX4); edgeLine4.setAttribute('y1', 0);
+    edgeLine4.setAttribute('x2', botX4); edgeLine4.setAttribute('y2', 100);
+
+    edge.style.opacity = ((w > 0.002 && w < 0.998) || (w2 > 0.002 && w2 < 0.998) || (w3 > 0.002 && w3 < 0.998) || (w4 > 0.002 && w4 < 0.998)) ? 1 : 0;
+
+    fxLeft.style.transform  = `translateX(${-w * 7}vw)`;
+    fxLeft.style.opacity    = clamp(1 - w * 1.5);
+    fxRight.style.transform = `translateX(${w * 9}vw)`;
+    fxRight.style.opacity   = clamp(1 - w * 1.25);
+    hint.style.opacity = clamp(1 - p * 14) * 0.9;
+
+    // фото чуть сдвигается к центру (к надписи) и подмигивает
+    portraitPar.style.setProperty('--sx', (-ease(clamp(s / (0.3 * H))) * 4).toFixed(2) + 'vw');
+    if (s > 0.12 * H && !winkDone) { winkDone = true; winkImg.classList.add('on'); setTimeout(() => winkImg.classList.remove('on'), 550); }
+    else if (s < 0.03 * H) winkDone = false;
+
+    aboutImg.style.transform = `translateX(${(1 - w) * -9}vw) scale(${1 + (1 - w) * 0.05})`;
+
+    const a = clamp((p - 0.42) / 0.5);
+    aboutTag.style.opacity = clamp(a * 12);
+    const n = words.length;
+    words.forEach((el, i) => {
+      const v = clamp((a - (i / n) * 0.72) / 0.12);
+      el.style.opacity = 0.12 + 0.88 * v;
+      el.style.filter = `blur(${(1 - v) * 6}px)`;
+      el.style.transform = `translateY(${(1 - v) * 10}px)`;
+    });
+
+    const show = a > 0.62;
+    if (show !== statsShown) {
+      statsShown = show;
+      stats.classList.toggle('in', show);
+      if (show) runCounters(); else nums.forEach(el => el.textContent = '');
+    }
+
+    // «Освіта»: текст и цифры гаснут, три карточки выезжают по очереди
+    { const out = ease(clamp(e / 0.22));
+      if (matchMedia('(max-width:820px)').matches) { aboutImg.style.transform = `translateX(${(1 - w) * -9}vw) scale(${(1 + (1 - w) * 0.05) * (1 - 0.44 * out)})`; aboutImg.style.opacity = (1 - out).toFixed(3); } else aboutImg.style.opacity = '';
+      aboutCopy.style.opacity = 1 - out; aboutCopy.style.transform = `translateY(${(-out * 26).toFixed(1)}px)`; aboutCopy.style.filter = out > 0 ? `blur(${(out * 6).toFixed(1)}px)` : 'none';
+      stats.style.opacity = 1 - out; stats.style.transform = `translateY(${(-out * 26).toFixed(1)}px)`; stats.style.filter = out > 0 ? `blur(${(out * 6).toFixed(1)}px)` : 'none';
+      eduTag.style.opacity = clamp((e - 0.2) / 0.1);
+      eduCards.forEach((c, i) => {
+        const v = ease(clamp((e - 0.24 - i * 0.12) / 0.2));
+        c.style.opacity = v; c.style.transform = `translateY(${((1 - v) * 34).toFixed(1)}px) scale(${(0.96 + 0.04 * v).toFixed(3)})`;
+        c.style.filter = v < 1 ? `blur(${((1 - v) * 6).toFixed(1)}px)` : 'none';
+      });
+    }
+
+    // work: проекты листаются скроллом, соседние на миг «призраком» накладываются
+    wkPhoto.style.transform = `translateX(${(1 - w2) * (matchMedia('(max-width:820px)').matches ? 6 : -6)}vw) scale(${1 + (1 - w2) * 0.04})`;
+    const pos = clamp((s - 3.6 * H) / (2.6 * H)) * 2;      // 0..2
+    wkPosNow = pos;
+    cnFill.style.width = (12 + (pos / 2) * 88) + '%';
+    { const t = projects[Math.min(2, Math.round(pos))].head; if (t && wkTag.textContent !== t) wkTag.textContent = t; }
+    wk.forEach((it, i) => {
+      const d = pos - i;
+      const v = clamp((0.65 - Math.abs(d)) / 0.35);
+      const blur = ((1 - v) * 6).toFixed(1);
+      it.card.style.opacity = v;
+      it.card.style.transform = `translateY(${(-d * 70).toFixed(1)}px)`;
+      it.card.style.filter = v < 1 ? `blur(${blur}px)` : 'none';
+      it.card.style.pointerEvents = v > 0.6 ? 'auto' : 'none';
+      it.mock.style.opacity = v;
+      it.mock.style.transform = `translateY(${(-d * 110).toFixed(1)}px) scale(${(0.92 + 0.08 * v).toFixed(3)})`;
+      it.mock.style.filter = v < 1 ? `blur(${blur}px)` : 'none';
+      it.num.style.opacity = v;
+      it.num.style.transform = `translateY(${(-d * 40).toFixed(1)}px)`;
+      if (it.arc) {
+        it.arc.setAttribute('stroke-dasharray', `${(it.gv * v).toFixed(1)} 100`);
+        it.gnum.textContent = Math.round(it.gv * v) + it.gs;
+      }
+      if (it.cells.length) it.cells.forEach(c => { c.style.opacity = (c.dataset.o * v).toFixed(2); });
+    });
+
+    // journey: год крутится 2021 → 2027, записи таймлайна растут снизу вверх
+    const q = clamp((s - 7.6 * H) / (2.8 * H));
+    jrPhoto.style.transform = `translateX(${(1 - w3) * -7}vw) scale(${1 + (1 - w3) * 0.04})`;
+    jrYearEl.style.transform = `translateX(${(1 - w3) * 5}vw)`;
+    jrYearEl.style.opacity = clamp(w3 * 2);
+    const hv = clamp((w3 - 0.5) / 0.45);
+    jrHead.forEach((sp, i) => { sp.style.transform = `translateY(${((1 - hv) * 112).toFixed(1)}%)`; });
+    jrTag.style.opacity = hv;
+    yStacks[3].style.transform = `translateY(${(-(1 + 6 * q) * 1.1).toFixed(3)}em)`;
+
+    const vB = clamp((w3 - 0.6) / 0.4);                    // B.Tech — появляется вместе со шторкой
+    const vI = clamp((q - 0.30) / 0.12);                   // стажировка — около 2023
+    const vT = clamp((q - 0.58) / 0.12);                   // Top 100 — около 2025
+    [vT, vI, vB].forEach((v, i) => {
+      const e = jrEnts[i];
+      e.style.opacity = v;
+      e.style.transform = `translateY(${((1 - v) * 28).toFixed(1)}px)`;
+      e.style.filter = v < 1 ? `blur(${((1 - v) * 5).toFixed(1)}px)` : 'none';
+    });
+    jrLine.style.transform = `scaleY(${(0.08 * vB + 0.46 * vI + 0.46 * vT).toFixed(3)})`;
+
+    // toolkit: заголовок, чипы по орбите вокруг портрета, наклонная лента
+    const tt = performance.now() / 1000, W = innerWidth, mob = W < 820;
+    tkPhoto.style.transform = `translateX(${(-50 + (1 - w4) * -14).toFixed(2)}%) scale(${(1 + (1 - w4) * 0.04).toFixed(3)})`;
+    const hv4 = clamp((w4 - 0.5) / 0.45);
+    tkHead.forEach(sp => { sp.style.transform = `translateY(${((1 - hv4) * 112).toFixed(1)}%)`; });
+    tkTag.style.opacity = hv4;
+    const open = clamp((w4 - 0.5) / 0.5), ocx = W / 2, ocy = H * (mob ? 0.6 : 0.5);
+    const orx = W * (mob ? 0.4 : 0.30), ory = H * (mob ? 0.2 : 0.30);
+    chips.forEach(c => {
+      const a = c.ph + tt * c.sp + s * 0.0006;
+      const z = Math.sin(a), k = 0.5 + 0.5 * z;               // 1 — спереди, 0 — сзади
+      const x = ocx + Math.cos(a) * orx * c.rr * open;
+      const y = ocy + z * ory * c.ry * open * 0.9 - (1 - open) * 20;
+      const sc = 0.78 + 0.32 * k;
+      c.el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%,-50%) scale(${sc.toFixed(3)})`;
+      c.el.style.opacity = (open * (0.55 + 0.45 * k)).toFixed(2);
+      c.el.style.filter = k < 0.45 ? `blur(${((0.45 - k) * 3).toFixed(1)}px)` : 'none';
+      c.el.style.zIndex = z > 0 ? 4 : 1;
+    });
+    const loopW = tkTrack.scrollWidth / 2;
+    if (loopW > 0) tkTrack.style.transform = `translateX(${(-((tt * 40 + s * 0.5) % loopW)).toFixed(1)}px)`;
+  }
+
+  /* ================= render: blocks 3–4 ================= */
+  let onRed = false;
+  function renderB(p) {
+    const mobB = matchMedia('(max-width:820px)').matches;
+    const pw = mobB ? clamp(p / 0.4) : p;                    // на телефоні шторка займає першу частину, далі — друга сторінка
+    const topEdge = Math.min(100, pw * 125);
+    const bottomEdge = Math.max(0, (pw - 0.18) * 125);
+    const clipB = `polygon(0 0, ${topEdge}% 0, ${bottomEdge}% 100%, 0 100%)`;
+    contact.style.clipPath = clipB;
+    contactFg.style.clipPath = clipB;
+
+    const right = 6 + (53 - 6) * p;
+    if (mobB) {
+      const q = ease(clamp((p - 0.25) / 0.2)), f = ease(clamp((p - 0.62) / 0.12));   // q — дівчина заїжджає; f — друга сторінка (форма) в кінці
+      tportrait.style.right = '-8vw'; tportrait.style.transform = `translateX(${((1 - q + f) * 120).toFixed(1)}%)`; tportrait.style.opacity = (q > 0 && f < 1) ? 1 : 0;
+      const fm = $('ct-form'); fm.style.opacity = f.toFixed(2); fm.style.transform = `translateY(${((1 - f) * 40).toFixed(1)}px)`; fm.style.visibility = f > 0 ? 'visible' : 'hidden';
+      document.querySelectorAll('.ct-giant, .ct-bottom, .ct-cta').forEach(el => { el.style.opacity = (1 - f).toFixed(2); el.style.visibility = f < 1 ? 'visible' : 'hidden'; el.style.transform = `translateY(${(-f * 40).toFixed(1)}px)`; });
+    }
+    else { tportrait.style.opacity = ''; tportrait.style.right = `${right}%`;
+    tportrait.style.transform = `translateX(${p * 50}%) scale(${1 + p * 0.05})`; }
+
+    onRed = pw > 0.55;
+  }
+
+  /* ================= packages ================= */
+  function pkPick(i) { const r = document.querySelectorAll('#ct-form input[name="topic"]'); if (r[i]) r[i].checked = true; goWrap('B', 1); }
+  { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el)); }
+
+
+  /* ================= consult → packages: диагональная шторка слева направо (как в верхних блоках) ================= */
+  { const cs = document.getElementById('consult'), pk = document.getElementById('packages'), pkw = document.getElementById('pkw'), line = document.getElementById('cp-line'), edgeC = document.getElementById('cp-edge');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let ticking = false;
+    const LEN = 0.9;                                           // длина шторки в экранах скролла
+    function layout() {
+      if (reduce) return;
+      pkw.style.height = (pk.offsetHeight + innerHeight * LEN) + 'px';
+      cs.style.top = Math.min(0, innerHeight - cs.offsetHeight) + 'px';
+    }
+    function upd() {
+      ticking = false;
+      const H = innerHeight, W = innerWidth, wr = pkw.getBoundingClientRect();
+      const w = ease(clamp(-wr.top / (H * LEN)));
+      if (w >= 0.998) { pk.style.clipPath = 'none'; edgeC.style.opacity = 0; return; }
+      const topX = -35 + w * 165, botX = topX - 30;
+      pk.style.clipPath = `polygon(0 0, ${topX}% 0, ${botX}% 100%, 0 100%)`;
+      const r = pk.getBoundingClientRect();
+      line.setAttribute('x1', (topX / 100 * W).toFixed(1)); line.setAttribute('y1', r.top.toFixed(1));
+      line.setAttribute('x2', (botX / 100 * W).toFixed(1)); line.setAttribute('y2', r.bottom.toFixed(1));
+      edgeC.style.opacity = w > 0.002 ? 1 : 0;
+    }
+    const req = () => { if (!ticking) { ticking = true; requestAnimationFrame(upd); } };
+    if (!reduce) { layout(); upd(); addEventListener('scroll', req, { passive: true }); addEventListener('resize', () => { layout(); req(); }); addEventListener('load', () => { layout(); req(); }); }
+  }
+
+  /* ================= nav state ================= */
+  let lastState = '';
+  function updateNav() {
+    const inB = scrollY + innerHeight * 0.5 >= topOf(wrapB);
+    const inP = !inB && scrollY + innerHeight * 0.5 >= topOf(document.getElementById('wrapC'));
+    const state = inB ? (onRed ? 'contact' : 'awards') : inP ? 'packages'
+                : (wT > 0.5 ? 'toolkit' : wJ > 0.5 ? 'journey' : (wW > 0.5 ? 'work' : (wA > 0.5 ? 'about' : 'hero')));
+    if (state === lastState) return;
+    lastState = state;
+    nav.dataset.state = state;
+    nAbout.classList.toggle('active', state === 'about');
+    nWork.classList.toggle('active', state === 'work');
+    nJourney.classList.toggle('active', state === 'journey');
+    nToolkit.classList.toggle('active', state === 'toolkit');
+    nPackages.classList.toggle('active', state === 'packages');
+    nAwards.classList.toggle('active', state === 'awards');
+    nContact.classList.toggle('active', state === 'contact');
+    document.body.classList.toggle('on-red', state === 'contact');
+  }
+
+
+  /* ================= contact form =================
+     Куди приходять заявки (заповни один із варіантів):
+       FORM_ENDPOINT — адреса форми, напр. Formspree: 'https://formspree.io/f/xxxxxxx'
+       CONTACT_EMAIL — email, на який відкриється готовий лист
+     Якщо обидва порожні, заявка копіюється й відкривається Direct в Instagram. */
+  const FORM_ENDPOINT = '';
+  const CONTACT_EMAIL = '';
+  const IG_DM = 'https://ig.me/m/viktoria_arabadzhi_';
+  const FORM_T0 = Date.now(); let lastSend = 0;
+  const cleanTxt = (v, n, nl) => String(v || '').replace(nl ? /[\u0000-\u0009\u000B-\u001F\u007F]/g : /[\u0000-\u001F\u007F]/g, ' ').replace(nl ? /[ \t]+/g : /\s+/g, ' ').trim().slice(0, n);
+  async function sendForm(e) {
+    e.preventDefault();
+    const form = $('ct-form'), name = $('cf-name'), phone = $('cf-phone'), email = $('cf-email'), msg = $('cf-msg');
+    const topic = (form.querySelector('input[name="topic"]:checked') || {}).value || '';
+    let ok = true;
+    [name, phone, email].forEach(el => {
+      const v = el.value.trim();
+      const bad = !v || (el === phone && v.replace(/\D/g, '').length < 6) || (el === email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v));
+      el.classList.remove('err'); el.removeAttribute('aria-invalid'); void el.offsetWidth;
+      if (bad) { el.classList.add('err'); el.setAttribute('aria-invalid','true'); ok = false; }
+    });
+    if (!ok) return false;
+    // захист від спаму: приховане поле-пастка, занадто швидка відправка, повторна відправка
+    if ($('cf-hp').value || Date.now() - FORM_T0 < 3000 || Date.now() - lastSend < 30000) { form.classList.add('sent'); return false; }
+    lastSend = Date.now();
+    const vName = cleanTxt(name.value, 100), vPhone = cleanTxt(phone.value, 30), vEmail = cleanTxt(email.value, 150), vContact = vPhone + ' · ' + vEmail, vMsg = cleanTxt(msg.value, 1000, true), vTopic = cleanTxt(topic, 50);
+    const text = `${T('Нова заявка з сайту')}\n${T('Ім’я')}: ${vName}\n${T('Телефон')}: ${vPhone}\n${T('Ел. пошта')}: ${vEmail}\n${T('Напрям')}: ${vTopic}\n${T('Повідомлення')}: ${vMsg || '—'}`;
+    const done = $('cf-done-text');
+    if (FORM_ENDPOINT) {
+      try {
+        const r = await fetch(FORM_ENDPOINT, { method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json' },
+          body: JSON.stringify({ name:vName, phone:vPhone, email:vEmail, contact:vContact, topic:vTopic, message:vMsg, _gotcha:'' }) });
+        if (!r.ok) throw new Error('bad status');
+      } catch (err) { done.textContent = T('Не вдалося надіслати. Спробуйте ще раз або напишіть в Instagram.'); form.classList.add('sent'); return false; }
+    } else if (CONTACT_EMAIL) {
+      location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(T('Заявка з сайту'))}&body=${encodeURIComponent(text)}`;
+      done.textContent = T('Відкрився лист із вашою заявкою. Залишилось натиснути «Надіслати».');
+    } else {
+      try { await navigator.clipboard.writeText(text); } catch (err) {}
+      window.open(IG_DM, '_blank', 'noopener');
+      done.textContent = T('Заявку скопійовано. Вставте її в Direct Instagram, який відкрився, і я відповім вам.');
+    }
+    // TODO (аналітика): події успішної заявки — спрацюють, лише коли підключено GA4 / Meta Pixel
+    try { if (typeof gtag === 'function') gtag('event', 'generate_lead'); if (typeof fbq === 'function') fbq('track', 'Lead'); } catch (err) {}
+    form.classList.add('sent');
+    return false;
+  }
+
+  /* ================= contact ================= */
+  function copyEmail() {
+    try { navigator.clipboard.writeText('@viktoria_arabadzhi_'); } catch (e) {}
+    const h = $('copy-hint');
+    h.textContent = T('✓ СКОПІЙОВАНО: @VIKTORIA_ARABADZHI_');
+    setTimeout(() => { h.textContent = T('© 2026 VIKTORIA ARABADZHI · НАТИСНІТЬ, ЩОБ СКОПІЮВАТИ'); }, 2500);
+  }
+
+  /* ================= cursor + parallax + main loop ================= */
+  let mx = 0, my = 0, tx = 0, ty = 0, cx = 0, cy = 0, rx = 0, ry = 0;
+  addEventListener('mousemove', e => {
+    tx = (e.clientX / innerWidth - .5) * 2;
+    ty = (e.clientY / innerHeight - .5) * 2;
+    cx = e.clientX; cy = e.clientY;
+  });
+  const dot = $('cur-dot'), ringEl = $('cur-ring');
+
+  function loop() {
+    cA += (tA - cA) * 0.12; if (Math.abs(tA - cA) < 0.3) cA = tA;
+    cB += (tB - cB) * 0.12; if (Math.abs(tB - cB) < 0.0002) cB = tB;
+    renderA(cA);
+    renderB(cB);
+    updateNav();
+
+    if (!isDragging) angle -= 0.25;
+    ring.style.transform = `rotateX(-7deg) rotateY(${angle}deg)`;
+
+    mx += (tx - mx) * 0.06; my += (ty - my) * 0.06;
+    stageA.style.setProperty('--mx', mx.toFixed(3));
+    stageA.style.setProperty('--my', my.toFixed(3));
+
+    rx += (cx - rx) * 0.18; ry += (cy - ry) * 0.18;
+    dot.style.transform   = `translate(${cx}px, ${cy}px)`;
+    ringEl.style.transform = `translate(${rx}px, ${ry}px)`;
+    requestAnimationFrame(loop);
+  }
+  loop();
+</script>
+</body>
+</html>

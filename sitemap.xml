@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TODO (🔴): замінити ВАШ-ДОМЕН на реальний домен -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ВАШ-ДОМЕН/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/privacy.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/impressum.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/de-agb.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/de-datenschutz.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/de-widerrufsrecht.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ВАШ-ДОМЕН/de-impressum.html</loc><lastmod>2026-12-21</lastmod></url>
+</urlset>
