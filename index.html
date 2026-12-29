@@ -711,7 +711,7 @@
       .btns { margin-top:12px; animation-delay:1.65s; }
       .hero-left .btn { margin-top:0; }
       /* кнопка біля руки/стегна зліва від портрета, у 2 рядки, не заходить на слово VIKTORIA */
-      .hero-left .btns { position:absolute; left:0; top:calc(100dvh - 92px - 21vh); margin:0; width:112px; }
+      .hero-left .btns { position:absolute; left:0; top:var(--btn-top, calc(100dvh - 92px - 21vh)); margin:0; width:112px; }
       .hero-left .btns .btn { display:block; width:100%; box-sizing:border-box; padding:10px 6px; font-size:10.5px; line-height:1.25; text-align:center; white-space:normal; }
       .scroll-hint { animation-delay:2.3s; }
       .par-giant { top:var(--giant-top,60vh); left:0; right:auto; width:100%; display:flex; justify-content:center; }
@@ -1230,7 +1230,7 @@ if (LANG === 'de') {
   const giant = document.getElementById('giant'), left = document.querySelector('.hero-left'), h1 = left && left.querySelector('.h1');
   if (!hero || !giant || !left || !h1) return;
   function fit() {
-    if (!mq.matches) { ['--fig-h', '--giant-fs', '--giant-top'].forEach(k => hero.style.removeProperty(k)); return; }
+    if (!mq.matches) { ['--fig-h', '--giant-fs', '--giant-top', '--btn-top'].forEach(k => hero.style.removeProperty(k)); return; }
     const W = innerWidth, H = (stage && stage.clientHeight) || innerHeight;
     giant.style.fontSize = '100px';
     const gw = giant.getBoundingClientRect().width || 1;
@@ -1243,6 +1243,9 @@ if (LANG === 'de') {
     hero.style.setProperty('--giant-fs', fs.toFixed(1) + 'px');
     hero.style.setProperty('--giant-top', (figTop + figH * 0.40).toFixed(0) + 'px');
     hero.style.setProperty('--fig-h', figH.toFixed(0) + 'px');
+    // кнопка «Залишити запит» — під словом VIKTORIA з відступом
+    const bt = Math.min(figTop + figH * 0.40 + fs * 0.9 + 14, H - 62) - left.offsetTop;
+    hero.style.setProperty('--btn-top', bt.toFixed(0) + 'px');
   }
   fit();
   addEventListener('resize', fit); addEventListener('orientationchange', fit); addEventListener('load', fit);
