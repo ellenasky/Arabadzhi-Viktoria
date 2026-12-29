@@ -710,6 +710,9 @@
       .lead { font-size:10.5px; line-height:1.42; max-width:min(36vw,160px); margin-top:12px; animation-delay:1.5s; }
       .btns { margin-top:12px; animation-delay:1.65s; }
       .hero-left .btn { margin-top:0; }
+      /* кнопка біля руки/стегна зліва від портрета, у 2 рядки, не заходить на слово VIKTORIA */
+      .hero-left .btns { position:absolute; left:0; top:calc(100dvh - 92px - 21vh); margin:0; width:32vw; max-width:130px; }
+      .hero-left .btns .btn { display:block; width:100%; box-sizing:border-box; padding:10px 6px; font-size:10.5px; line-height:1.25; text-align:center; white-space:normal; }
       .scroll-hint { animation-delay:2.3s; }
       .par-giant { top:var(--giant-top,60vh); left:0; right:auto; width:100%; display:flex; justify-content:center; }
       .giant { font-size:var(--giant-fs,29vw); line-height:.9; animation:heroWordIn 1.4s cubic-bezier(.2,.75,.2,1) .8s both; }
